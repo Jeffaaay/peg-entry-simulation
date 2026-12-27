@@ -1,0 +1,23 @@
+<mujoco model="Translational square peg">
+  <option timestep="0.0005" gravity="0 0 0" integrator="implicitfast" solver="Newton" iterations="50" tolerance="1e-10"/>
+  <default>
+    <geom type="box" friction="0.4 0.001 0.0001" solref="0.002 1" solimp="0.95 0.99 0.0001" rgba="0.27 0.43 0.58 1"/>
+  </default>
+  <worldbody>
+    <!-- The rim is z=0. Full width 6 mm, through-hole depth 8 mm. -->
+    <geom name="east"  pos="0.009 0 -0.004"  size="0.006 0.015 0.004"/>
+    <geom name="west"  pos="-0.009 0 -0.004" size="0.006 0.015 0.004"/>
+    <geom name="north" pos="0 0.009 -0.004"  size="0.003 0.006 0.004"/>
+    <geom name="south" pos="0 -0.009 -0.004" size="0.003 0.006 0.004"/>
+    <body name="plug" pos="0 0 0.0075">
+      <joint type="slide" name="x" axis="1 0 0" stiffness="40" damping="0.35"/>
+      <joint type="slide" name="y" axis="0 1 0" stiffness="40" damping="0.35"/>
+      <joint type="slide" name="z" axis="0 0 1"/>
+      <geom name="peg" size="0.002 0.002 0.006" mass="0.040" rgba="0.04 0.60 0.50 1"/>
+      <site name="tip" pos="0 0 -0.006" size="0.0001"/>
+    </body>
+  </worldbody>
+  <actuator>
+    <velocity name="feed" joint="z" kv="40" forcerange="-1.2 1.2"/>
+  </actuator>
+</mujoco>

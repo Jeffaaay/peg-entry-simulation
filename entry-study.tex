@@ -1,0 +1,103 @@
+\documentclass[letterpaper,10pt,conference]{ieeeconf}
+\IEEEoverridecommandlockouts
+\overrideIEEEmargins
+\usepackage{amsmath,graphicx,booktabs,iftex}
+\ifXeTeX
+  \usepackage{fontspec}
+  \setmainfont{Liberation Serif}
+  \setsansfont{Liberation Sans}
+\fi
+\pagestyle{empty}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{2.3pt}
+\newcommand{\stripline}[2]{\noindent{\sffamily\footnotesize\bfseries
+  ROBOT ASSEMBLY \quad / \quad SIMULATION PILOT \hfill #1 \quad / \quad #2}\par
+  \vspace{1pt}\hrule\vspace{8pt}}
+\newcommand{\heading}[1]{\par\vspace{5pt}\noindent{\sffamily\bfseries #1}\par\nobreak}
+\newcommand{\plot}[3]{\noindent\makebox[\textwidth]{\includegraphics[width=.96\textwidth]{figures/#1.pdf}}\par
+  \vspace{2pt}\noindent{\small\textbf{Fig. #2.} #3\par}\vspace{6pt}\hrule\vspace{4pt}}
+\begin{document}
+\twocolumn[{
+\stripline{WORKING DRAFT}{01}
+{\sffamily\bfseries\fontsize{20}{23}\selectfont
+Does a centered plug stay aligned until contact?\par}
+\vspace{4pt}
+{\large\itshape How lateral stiffness changes the value of motion history in simulated insertion\par}
+\vspace{7pt}
+\noindent\textbf{Abstract.}
+A delayed reading may place a plug inside an opening while the plug is moving toward the rim.
+We simulate a square peg on a compliant support and rank descents using only pre-motion measurements.
+At 20 ms latency and 50\% selection, a predictor calibrated at 40 N/m misses the depth criterion in 31.4\% of selected trials at that stiffness and 59.9\% at 90 N/m. Recalibrating at 90 N/m reduces the latter fraction to 25.0\%.
+These results concern one simulated fixture. They do not establish connector seating or hardware performance.\par
+\vspace{8pt}
+\plot{entry}{1}{Two held-out trials at 40 N/m. Both observed centers are within 0.45 mm of the target on each axis. By the last sample before contact, one plug overlaps the rim. The depth traces coincide during free descent. Markers show 50 ms intervals.}
+}]
+\raggedbottom
+\heading{1 \quad The decision before contact}
+A controller may be commanded to the center while lateral motion persists. We ask which planned descents should proceed if only a fixed fraction can be attempted. We use noisy observations available before descent and evaluate the subsequent simulated motion of every candidate, including those a rule would reject.
+
+Related work models forces during connector insertion [1]. We isolate an earlier question about timing and misalignment. At a common selection fraction [2], a rule cannot improve its score simply by rejecting more trials.
+
+\heading{2 \quad Model and endpoint}
+A 40 g rigid plug translates along three axes in MuJoCo 3.5.0 [3]. The plug is 4 mm square and 12 mm long. A 6 mm square through-hole in an 8 mm plate leaves 1 mm clearance per side. We omit rotation, gravity and cable deformation. Each lateral axis follows
+\[
+ m\ddot{x}+c\dot{x}+k(x-b)=F_{\rm contact},
+\]
+with damping $c=0.35$ N\,s/m, equilibrium offset $b$ and stiffness $k\in\{40,65,90\}$ N/m. Sliding friction is 0.4. The tip starts 1.5 mm above the rim. At time zero a servo requests 30 mm/s downward, capped at 1.2~N.
+\newpage
+\heading{3 \quad What the predictor sees}
+At $-100$ ms, each axis independently draws $b$ uniformly from $[-1.6,1.6]$ mm. Gaussian perturbations about $b$ and zero velocity have standard deviations 1.2 mm and 40 mm/s, respectively. Independent Gaussian noise has zero mean and standard deviation 0.08 mm per axis every 10 ms.
+
+Each rule sees seven consecutive positions ending at $-L$, where $L$ is 0, 20 or 40 ms. A smaller maximum absolute axis offset ranks higher. \emph{Last sample} uses just the final reading. \emph{Window max} takes the worst offset across all seven. \emph{Linear trend} extrapolates a straight line fitted in time to $+50$ ms.
+
+The fitted predictor learns seven weights by least squares, shared between axes, without an intercept. Its target is the true lateral position at $+50$ ms, when the tip is still 0.023 mm above the plate. This target is available during calibration only. Each latency has its own weights.
+
+\heading{4 \quad An independent outcome}
+A trial passes if depth is at least 3.5 mm at each of 230, 240 and 250 ms. All other trials count as misses. This endpoint uses axial displacement after contact, independently of the alignment score. It cannot verify locking, electrical continuity or safe contact force.
+
+\clearpage
+\twocolumn[{
+\stripline{RESULTS AND LIMITS}{02}
+{\sffamily\bfseries\fontsize{18}{21}\selectfont
+A change in stiffness can reverse the ranking\par}
+\vspace{7pt}
+\plot{transfer}{2}{At 20 ms latency each rule selects the lowest-scoring fraction of the same 3,000 trials. Lower is better. The vertical guide marks 50\%. At 40 N/m the two stiffness-matched fits are identical, so only one is drawn. At 100\% every rule attempts every descent.}
+}]
+\raggedbottom
+\heading{5 \quad Calibration and evaluation}
+Each stiffness uses the same 1,000 calibration draws and a disjoint set of 3,000 test draws. Initial conditions and noise match across stiffnesses. The 9,000 test trajectories form 3,000 matched triplets. Latency changes the visible readings only. The pooled fit uses 500 distinct calibration draws at 40 N/m and the other 500 at 90 N/m. The 65 N/m condition is unseen by this fit. A local refit uses 1,000 draws at the test stiffness.
+
+\smallskip
+\noindent{\small\textbf{Table 1.} Miss count and percentage among 1,500 selected descents per column at 20 ms latency.\par}
+\vspace{3pt}
+\noindent\resizebox{\columnwidth}{!}{\begin{tabular}{@{}lrrr@{}}
+\toprule
+Rule & 40 N/m & 65 N/m & 90 N/m\\
+\midrule
+\input results/table.tex
+\bottomrule
+\end{tabular}}\par
+\smallskip
+\heading{6 \quad Where transfer breaks}
+Compared with the window maximum, the fit trained at 40 N/m reduces misses by 38.0 percentage points at 40 N/m (95\% interval 35.7 to 40.5). At 90 N/m it increases misses by 8.5 points (6.1 to 11.1). Recalibration there reduces misses by 34.9 points (32.4 to 37.3) versus retaining the original fit. Intervals use 1,000 paired percentile bootstrap samples, re-ranking each resample with the fitted weights fixed.
+
+Pooling cuts the miss fraction at the unseen 65 N/m from 50.5\% to 34.4\%. That gain comes with a cost at 40 N/m, where misses rise from 31.4\% to 56.3\%. Pooling is a compromise across these settings.
+\newpage
+\heading{7 \quad What changes in operation}
+Ranking a batch differs from deciding one trial at a time. With cutoffs fixed at each fit's median calibration score, at 90 N/m and 20 ms latency the original fit selects 682 of 3,000 trials and misses 406. The local refit selects 1,422 and misses 301.
+
+At 90 N/m the original fit misses 49.8\%, 59.9\% and 67.2\% of its selected half at 0, 20 and 40 ms respectively. The local refit stays between 25.0\% and 25.4\%. Changing stiffness alters the phase of lateral motion during the observation and prediction windows. The fitted weights can thus become specific to one fixture.
+
+\heading{8 \quad Checks and remaining work}
+Halving the integration step from 0.50 to 0.25 ms changes 15 of 9,000 depth labels. Reusing the original rankings changes the miss count by at most four per 1,500 selected trials. A single outcome can still flip by almost 6 mm. The check concerns outcome sensitivity, without retraining.
+
+These exploratory ranges have no hardware calibration. Next, freeze the rules and compare them with a dynamics-based observer under new geometries, friction and rotational errors. A cable and latch would need separate models before claims about connector seating.
+
+\heading{References and provenance}
+{\footnotesize
+\noindent[1] K. Tracy et al., \emph{Efficient Online Learning of Contact Force Models for Connector Insertion}, arXiv:2312.09190, 2023.\par
+\noindent[2] Y. Geifman and R. El-Yaniv, \emph{Selective Classification for Deep Neural Networks}, NeurIPS, 2017.\par
+\noindent[3] E. Todorov, T. Erez and Y. Tassa, \emph{MuJoCo: A Physics Engine for Model-Based Control}, IROS, 2012.\par
+\smallskip
+\noindent OpenAI Codex assisted with the model, analysis, plots and draft. Author review is pending. All observations are synthetic.\par}
+\end{document}

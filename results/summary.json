@@ -1,0 +1,4944 @@
+{
+  "seeds": {
+    "fit": 5101,
+    "test": 5102,
+    "bootstrap": 5103
+  },
+  "versions": [
+    "3.5.0",
+    "2.2.6"
+  ],
+  "n_fit": 1000,
+  "n_test_per_split": 3000,
+  "fit": {
+    "nominal": {
+      "0": {
+        "w": [
+          1.5129928976397673,
+          -0.15330836853230945,
+          -0.9778960711785835,
+          -1.1652904736102263,
+          -0.6055323896177467,
+          0.39684378545119325,
+          1.9417212431364164
+        ],
+        "cutoffs": {
+          "latest": 1.3021963887312027,
+          "dwell": 1.9618159816581553,
+          "linear": 2.3707894893954027,
+          "learned": 1.235770683724723
+        }
+      },
+      "20": {
+        "w": [
+          1.8182929548465079,
+          -0.04023261146020607,
+          -1.047787044053964,
+          -1.2598478677264962,
+          -0.8214239198222382,
+          0.31087193420900394,
+          1.9862748483425208
+        ],
+        "cutoffs": {
+          "latest": 1.3374026531125032,
+          "dwell": 2.024819334204737,
+          "linear": 2.9086180082311657,
+          "learned": 1.2489723522261034
+        }
+      },
+      "40": {
+        "w": [
+          1.7605786013296567,
+          0.17098752510940585,
+          -0.9050250128592121,
+          -1.172212484685352,
+          -0.8215392247681221,
+          0.18669007721138303,
+          1.7451326585521005
+        ],
+        "cutoffs": {
+          "latest": 1.3933641788414155,
+          "dwell": 2.1285394410847136,
+          "linear": 3.63443310613917,
+          "learned": 1.242672202311986
+        }
+      }
+    },
+    "middle": {
+      "0": {
+        "w": [
+          1.2561160458031442,
+          0.03824514673590146,
+          -0.6245517624173489,
+          -0.7991223251378817,
+          -0.44306064376904664,
+          0.2542586095604925,
+          1.2957935684710349
+        ],
+        "cutoffs": {
+          "latest": 1.2823509745923223,
+          "dwell": 1.8838669056446298,
+          "linear": 2.418136850047387,
+          "learned": 1.2188476419739487
+        }
+      },
+      "20": {
+        "w": [
+          1.1746502481238952,
+          0.17120387186884684,
+          -0.4245045151603253,
+          -0.6106604664755158,
+          -0.44401089107538305,
+          0.15013243687501243,
+          0.9652148829804714
+        ],
+        "cutoffs": {
+          "latest": 1.3400443644772153,
+          "dwell": 2.0444303653863436,
+          "linear": 3.468234672577813,
+          "learned": 1.2234403515799355
+        }
+      },
+      "40": {
+        "w": [
+          0.8218312452044119,
+          0.25704752364496564,
+          -0.16254436120323446,
+          -0.316140900806353,
+          -0.24312650127508928,
+          0.06517412837431659,
+          0.571677543543666
+        ],
+        "cutoffs": {
+          "latest": 1.3326272746779517,
+          "dwell": 2.1296026807685564,
+          "linear": 4.194342438549848,
+          "learned": 1.2196948715482705
+        }
+      }
+    },
+    "stiff": {
+      "0": {
+        "w": [
+          0.9688575158315331,
+          0.16788958787255914,
+          -0.3214194351536738,
+          -0.47814361393826943,
+          -0.28359306282124624,
+          0.14771903134202255,
+          0.7884491538567159
+        ],
+        "cutoffs": {
+          "latest": 1.202794829267243,
+          "dwell": 1.823838595363232,
+          "linear": 2.1476632691038393,
+          "learned": 1.186336004825264
+        }
+      },
+      "20": {
+        "w": [
+          0.6754626799926126,
+          0.24638026295873447,
+          -0.04266599713746924,
+          -0.1739176009338827,
+          -0.1662908875830867,
+          0.07427569622897852,
+          0.38092442297295387
+        ],
+        "cutoffs": {
+          "latest": 1.2858950791389654,
+          "dwell": 2.0010691051152625,
+          "linear": 3.475445560044605,
+          "learned": 1.1787518925640081
+        }
+      },
+      "40": {
+        "w": [
+          0.30025822213521036,
+          0.20047177215576042,
+          0.12255233793446718,
+          0.069865591840758,
+          0.05840011691683021,
+          0.08967518708643894,
+          0.15823156965933224
+        ],
+        "cutoffs": {
+          "latest": 1.3596016048864,
+          "dwell": 2.174563051307791,
+          "linear": 4.7075928858634635,
+          "learned": 1.2049638864815242
+        }
+      }
+    },
+    "pooled": {
+      "0": {
+        "w": [
+          0.10295224079022522,
+          0.5573379725698073,
+          0.3731012614047425,
+          -0.41050703167706815,
+          -1.189373086503686,
+          -0.7920858759007472,
+          2.219998733533228
+        ],
+        "cutoffs": {
+          "latest": 1.2486866095113975,
+          "dwell": 1.9060618083927987,
+          "linear": 2.229013111831671,
+          "learned": 1.0535303109358425
+        }
+      },
+      "20": {
+        "w": [
+          0.37167494083081304,
+          0.34571067158130314,
+          0.23106397011172408,
+          -0.2864893405566156,
+          -0.9001074506612128,
+          -0.6447391960484065,
+          1.6561953057973577
+        ],
+        "cutoffs": {
+          "latest": 1.3246543508141602,
+          "dwell": 2.0100692545457255,
+          "linear": 3.2211258656368766,
+          "learned": 0.9576015076398328
+        }
+      },
+      "40": {
+        "w": [
+          0.6719904414806612,
+          -0.06928236704430812,
+          -0.015484063598917741,
+          0.14880940112668367,
+          -0.43141878969394654,
+          -0.4817121387890896,
+          0.9039188056500588
+        ],
+        "cutoffs": {
+          "latest": 1.3763190591337207,
+          "dwell": 2.175981502119738,
+          "linear": 4.186630487117231,
+          "learned": 0.8974177231592366
+        }
+      }
+    }
+  },
+  "test": {
+    "nominal": {
+      "k": 40,
+      "all": {
+        "released": 3000,
+        "miss": 1916,
+        "rejected_good": 0,
+        "miss_pct": 63.8667
+      },
+      "dt_check": {
+        "n": 3000,
+        "changed": 4,
+        "max_end_delta_mm": 5.95800816224365
+      },
+      "lag_ms": {
+        "0": {
+          "latest": {
+            "fixed": {
+              "released": 1488,
+              "miss": 833,
+              "rejected_good": 429,
+              "miss_pct": 55.9812
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 843,
+              "rejected_good": 423,
+              "miss_pct": 56.2
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 152,
+                "rejected_good": 936,
+                "miss_pct": 50.6667
+              },
+              "20": {
+                "released": 600,
+                "miss": 301,
+                "rejected_good": 785,
+                "miss_pct": 50.1667
+              },
+              "30": {
+                "released": 900,
+                "miss": 489,
+                "rejected_good": 673,
+                "miss_pct": 54.3333
+              },
+              "40": {
+                "released": 1200,
+                "miss": 670,
+                "rejected_good": 554,
+                "miss_pct": 55.8333
+              },
+              "50": {
+                "released": 1500,
+                "miss": 840,
+                "rejected_good": 424,
+                "miss_pct": 56.0
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1037,
+                "rejected_good": 321,
+                "miss_pct": 57.6111
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1243,
+                "rejected_good": 227,
+                "miss_pct": 59.1905
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1458,
+                "rejected_good": 142,
+                "miss_pct": 60.75
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1671,
+                "rejected_good": 55,
+                "miss_pct": 61.8889
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1916,
+                "rejected_good": 0,
+                "miss_pct": 63.8667
+              }
+            }
+          },
+          "dwell": {
+            "fixed": {
+              "released": 1494,
+              "miss": 1010,
+              "rejected_good": 600,
+              "miss_pct": 67.6037
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 1018,
+              "rejected_good": 598,
+              "miss_pct": 67.8667
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 183,
+                "rejected_good": 967,
+                "miss_pct": 61.0
+              },
+              "20": {
+                "released": 600,
+                "miss": 382,
+                "rejected_good": 866,
+                "miss_pct": 63.6667
+              },
+              "30": {
+                "released": 900,
+                "miss": 588,
+                "rejected_good": 772,
+                "miss_pct": 65.3333
+              },
+              "40": {
+                "released": 1200,
+                "miss": 805,
+                "rejected_good": 689,
+                "miss_pct": 67.0833
+              },
+              "50": {
+                "released": 1500,
+                "miss": 1015,
+                "rejected_good": 599,
+                "miss_pct": 67.6667
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1218,
+                "rejected_good": 502,
+                "miss_pct": 67.6667
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1424,
+                "rejected_good": 408,
+                "miss_pct": 67.8095
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1605,
+                "rejected_good": 289,
+                "miss_pct": 66.875
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1776,
+                "rejected_good": 160,
+                "miss_pct": 65.7778
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1916,
+                "rejected_good": 0,
+                "miss_pct": 63.8667
+              }
+            }
+          },
+          "linear": {
+            "fixed": {
+              "released": 1460,
+              "miss": 831,
+              "rejected_good": 455,
+              "miss_pct": 56.9178
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 863,
+              "rejected_good": 443,
+              "miss_pct": 57.5333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 173,
+                "rejected_good": 957,
+                "miss_pct": 57.6667
+              },
+              "20": {
+                "released": 600,
+                "miss": 332,
+                "rejected_good": 816,
+                "miss_pct": 55.3333
+              },
+              "30": {
+                "released": 900,
+                "miss": 500,
+                "rejected_good": 684,
+                "miss_pct": 55.5556
+              },
+              "40": {
+                "released": 1200,
+                "miss": 667,
+                "rejected_good": 551,
+                "miss_pct": 55.5833
+              },
+              "50": {
+                "released": 1500,
+                "miss": 860,
+                "rejected_good": 444,
+                "miss_pct": 57.3333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1052,
+                "rejected_good": 336,
+                "miss_pct": 58.4444
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1244,
+                "rejected_good": 228,
+                "miss_pct": 59.2381
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1451,
+                "rejected_good": 135,
+                "miss_pct": 60.4583
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1667,
+                "rejected_good": 51,
+                "miss_pct": 61.7407
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1916,
+                "rejected_good": 0,
+                "miss_pct": 63.8667
+              }
+            }
+          },
+          "learned": {
+            "fixed": {
+              "released": 1519,
+              "miss": 472,
+              "rejected_good": 37,
+              "miss_pct": 31.0731
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 461,
+              "rejected_good": 41,
+              "miss_pct": 30.7333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 1,
+                "rejected_good": 785,
+                "miss_pct": 0.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 23,
+                "rejected_good": 507,
+                "miss_pct": 3.8333
+              },
+              "30": {
+                "released": 900,
+                "miss": 90,
+                "rejected_good": 274,
+                "miss_pct": 10.0
+              },
+              "40": {
+                "released": 1200,
+                "miss": 241,
+                "rejected_good": 125,
+                "miss_pct": 20.0833
+              },
+              "50": {
+                "released": 1500,
+                "miss": 458,
+                "rejected_good": 42,
+                "miss_pct": 30.5333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 725,
+                "rejected_good": 9,
+                "miss_pct": 40.2778
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1016,
+                "rejected_good": 0,
+                "miss_pct": 48.381
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1316,
+                "rejected_good": 0,
+                "miss_pct": 54.8333
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1616,
+                "rejected_good": 0,
+                "miss_pct": 59.8519
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1916,
+                "rejected_good": 0,
+                "miss_pct": 63.8667
+              }
+            }
+          },
+          "pooled": {
+            "fixed": {
+              "released": 1700,
+              "miss": 820,
+              "rejected_good": 204,
+              "miss_pct": 48.2353
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 674,
+              "rejected_good": 254,
+              "miss_pct": 44.9333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 59,
+                "rejected_good": 843,
+                "miss_pct": 19.6667
+              },
+              "20": {
+                "released": 600,
+                "miss": 169,
+                "rejected_good": 653,
+                "miss_pct": 28.1667
+              },
+              "30": {
+                "released": 900,
+                "miss": 301,
+                "rejected_good": 485,
+                "miss_pct": 33.4444
+              },
+              "40": {
+                "released": 1200,
+                "miss": 480,
+                "rejected_good": 364,
+                "miss_pct": 40.0
+              },
+              "50": {
+                "released": 1500,
+                "miss": 672,
+                "rejected_good": 256,
+                "miss_pct": 44.8
+              },
+              "60": {
+                "released": 1800,
+                "miss": 890,
+                "rejected_good": 174,
+                "miss_pct": 49.4444
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1122,
+                "rejected_good": 106,
+                "miss_pct": 53.4286
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1367,
+                "rejected_good": 51,
+                "miss_pct": 56.9583
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1631,
+                "rejected_good": 15,
+                "miss_pct": 60.4074
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1916,
+                "rejected_good": 0,
+                "miss_pct": 63.8667
+              }
+            }
+          },
+          "refit": {
+            "fixed": {
+              "released": 1519,
+              "miss": 472,
+              "rejected_good": 37,
+              "miss_pct": 31.0731
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 461,
+              "rejected_good": 41,
+              "miss_pct": 30.7333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 1,
+                "rejected_good": 785,
+                "miss_pct": 0.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 23,
+                "rejected_good": 507,
+                "miss_pct": 3.8333
+              },
+              "30": {
+                "released": 900,
+                "miss": 90,
+                "rejected_good": 274,
+                "miss_pct": 10.0
+              },
+              "40": {
+                "released": 1200,
+                "miss": 241,
+                "rejected_good": 125,
+                "miss_pct": 20.0833
+              },
+              "50": {
+                "released": 1500,
+                "miss": 458,
+                "rejected_good": 42,
+                "miss_pct": 30.5333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 725,
+                "rejected_good": 9,
+                "miss_pct": 40.2778
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1016,
+                "rejected_good": 0,
+                "miss_pct": 48.381
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1316,
+                "rejected_good": 0,
+                "miss_pct": 54.8333
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1616,
+                "rejected_good": 0,
+                "miss_pct": 59.8519
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1916,
+                "rejected_good": 0,
+                "miss_pct": 63.8667
+              }
+            }
+          }
+        },
+        "20": {
+          "latest": {
+            "fixed": {
+              "released": 1489,
+              "miss": 990,
+              "rejected_good": 585,
+              "miss_pct": 66.4876
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 999,
+              "rejected_good": 579,
+              "miss_pct": 66.6
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 209,
+                "rejected_good": 993,
+                "miss_pct": 69.6667
+              },
+              "20": {
+                "released": 600,
+                "miss": 416,
+                "rejected_good": 900,
+                "miss_pct": 69.3333
+              },
+              "30": {
+                "released": 900,
+                "miss": 606,
+                "rejected_good": 790,
+                "miss_pct": 67.3333
+              },
+              "40": {
+                "released": 1200,
+                "miss": 796,
+                "rejected_good": 680,
+                "miss_pct": 66.3333
+              },
+              "50": {
+                "released": 1500,
+                "miss": 995,
+                "rejected_good": 579,
+                "miss_pct": 66.3333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1193,
+                "rejected_good": 477,
+                "miss_pct": 66.2778
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1385,
+                "rejected_good": 369,
+                "miss_pct": 65.9524
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1573,
+                "rejected_good": 257,
+                "miss_pct": 65.5417
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1756,
+                "rejected_good": 140,
+                "miss_pct": 65.037
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1916,
+                "rejected_good": 0,
+                "miss_pct": 63.8667
+              }
+            }
+          },
+          "dwell": {
+            "fixed": {
+              "released": 1456,
+              "miss": 1018,
+              "rejected_good": 646,
+              "miss_pct": 69.9176
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 1044,
+              "rejected_good": 624,
+              "miss_pct": 69.6
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 208,
+                "rejected_good": 992,
+                "miss_pct": 69.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 415,
+                "rejected_good": 899,
+                "miss_pct": 69.1667
+              },
+              "30": {
+                "released": 900,
+                "miss": 636,
+                "rejected_good": 820,
+                "miss_pct": 70.6667
+              },
+              "40": {
+                "released": 1200,
+                "miss": 846,
+                "rejected_good": 730,
+                "miss_pct": 70.5
+              },
+              "50": {
+                "released": 1500,
+                "miss": 1041,
+                "rejected_good": 625,
+                "miss_pct": 69.4
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1246,
+                "rejected_good": 530,
+                "miss_pct": 69.2222
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1440,
+                "rejected_good": 424,
+                "miss_pct": 68.5714
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1621,
+                "rejected_good": 305,
+                "miss_pct": 67.5417
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1778,
+                "rejected_good": 162,
+                "miss_pct": 65.8519
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1916,
+                "rejected_good": 0,
+                "miss_pct": 63.8667
+              }
+            }
+          },
+          "linear": {
+            "fixed": {
+              "released": 1483,
+              "miss": 950,
+              "rejected_good": 551,
+              "miss_pct": 64.0593
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 966,
+              "rejected_good": 546,
+              "miss_pct": 64.4
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 207,
+                "rejected_good": 991,
+                "miss_pct": 69.0
+              },
+              "20": {
+                "released": 600,
+                "miss": 397,
+                "rejected_good": 881,
+                "miss_pct": 66.1667
+              },
+              "30": {
+                "released": 900,
+                "miss": 589,
+                "rejected_good": 773,
+                "miss_pct": 65.4444
+              },
+              "40": {
+                "released": 1200,
+                "miss": 767,
+                "rejected_good": 651,
+                "miss_pct": 63.9167
+              },
+              "50": {
+                "released": 1500,
+                "miss": 963,
+                "rejected_good": 547,
+                "miss_pct": 64.2
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1158,
+                "rejected_good": 442,
+                "miss_pct": 64.3333
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1351,
+                "rejected_good": 335,
+                "miss_pct": 64.3333
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1540,
+                "rejected_good": 224,
+                "miss_pct": 64.1667
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1719,
+                "rejected_good": 103,
+                "miss_pct": 63.6667
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1916,
+                "rejected_good": 0,
+                "miss_pct": 63.8667
+              }
+            }
+          },
+          "learned": {
+            "fixed": {
+              "released": 1566,
+              "miss": 528,
+              "rejected_good": 46,
+              "miss_pct": 33.7165
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 475,
+              "rejected_good": 55,
+              "miss_pct": 31.6667
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 4,
+                "rejected_good": 788,
+                "miss_pct": 1.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 33,
+                "rejected_good": 517,
+                "miss_pct": 5.5
+              },
+              "30": {
+                "released": 900,
+                "miss": 118,
+                "rejected_good": 302,
+                "miss_pct": 13.1111
+              },
+              "40": {
+                "released": 1200,
+                "miss": 263,
+                "rejected_good": 147,
+                "miss_pct": 21.9167
+              },
+              "50": {
+                "released": 1500,
+                "miss": 471,
+                "rejected_good": 55,
+                "miss_pct": 31.4
+              },
+              "60": {
+                "released": 1800,
+                "miss": 734,
+                "rejected_good": 18,
+                "miss_pct": 40.7778
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1019,
+                "rejected_good": 3,
+                "miss_pct": 48.5238
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1316,
+                "rejected_good": 0,
+                "miss_pct": 54.8333
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1616,
+                "rejected_good": 0,
+                "miss_pct": 59.8519
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1916,
+                "rejected_good": 0,
+                "miss_pct": 63.8667
+              }
+            }
+          },
+          "pooled": {
+            "fixed": {
+              "released": 1757,
+              "miss": 1017,
+              "rejected_good": 344,
+              "miss_pct": 57.8828
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 846,
+              "rejected_good": 426,
+              "miss_pct": 56.4
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 131,
+                "rejected_good": 915,
+                "miss_pct": 43.6667
+              },
+              "20": {
+                "released": 600,
+                "miss": 267,
+                "rejected_good": 751,
+                "miss_pct": 44.5
+              },
+              "30": {
+                "released": 900,
+                "miss": 447,
+                "rejected_good": 631,
+                "miss_pct": 49.6667
+              },
+              "40": {
+                "released": 1200,
+                "miss": 640,
+                "rejected_good": 524,
+                "miss_pct": 53.3333
+              },
+              "50": {
+                "released": 1500,
+                "miss": 845,
+                "rejected_good": 429,
+                "miss_pct": 56.3333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1040,
+                "rejected_good": 324,
+                "miss_pct": 57.7778
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1254,
+                "rejected_good": 238,
+                "miss_pct": 59.7143
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1478,
+                "rejected_good": 162,
+                "miss_pct": 61.5833
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1688,
+                "rejected_good": 72,
+                "miss_pct": 62.5185
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1916,
+                "rejected_good": 0,
+                "miss_pct": 63.8667
+              }
+            }
+          },
+          "refit": {
+            "fixed": {
+              "released": 1566,
+              "miss": 528,
+              "rejected_good": 46,
+              "miss_pct": 33.7165
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 475,
+              "rejected_good": 55,
+              "miss_pct": 31.6667
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 4,
+                "rejected_good": 788,
+                "miss_pct": 1.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 33,
+                "rejected_good": 517,
+                "miss_pct": 5.5
+              },
+              "30": {
+                "released": 900,
+                "miss": 118,
+                "rejected_good": 302,
+                "miss_pct": 13.1111
+              },
+              "40": {
+                "released": 1200,
+                "miss": 263,
+                "rejected_good": 147,
+                "miss_pct": 21.9167
+              },
+              "50": {
+                "released": 1500,
+                "miss": 471,
+                "rejected_good": 55,
+                "miss_pct": 31.4
+              },
+              "60": {
+                "released": 1800,
+                "miss": 734,
+                "rejected_good": 18,
+                "miss_pct": 40.7778
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1019,
+                "rejected_good": 3,
+                "miss_pct": 48.5238
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1316,
+                "rejected_good": 0,
+                "miss_pct": 54.8333
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1616,
+                "rejected_good": 0,
+                "miss_pct": 59.8519
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1916,
+                "rejected_good": 0,
+                "miss_pct": 63.8667
+              }
+            }
+          }
+        },
+        "40": {
+          "latest": {
+            "fixed": {
+              "released": 1457,
+              "miss": 1038,
+              "rejected_good": 665,
+              "miss_pct": 71.2423
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 1067,
+              "rejected_good": 647,
+              "miss_pct": 71.1333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 212,
+                "rejected_good": 996,
+                "miss_pct": 70.6667
+              },
+              "20": {
+                "released": 600,
+                "miss": 441,
+                "rejected_good": 925,
+                "miss_pct": 73.5
+              },
+              "30": {
+                "released": 900,
+                "miss": 652,
+                "rejected_good": 836,
+                "miss_pct": 72.4444
+              },
+              "40": {
+                "released": 1200,
+                "miss": 850,
+                "rejected_good": 734,
+                "miss_pct": 70.8333
+              },
+              "50": {
+                "released": 1500,
+                "miss": 1065,
+                "rejected_good": 649,
+                "miss_pct": 71.0
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1271,
+                "rejected_good": 555,
+                "miss_pct": 70.6111
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1468,
+                "rejected_good": 452,
+                "miss_pct": 69.9048
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1637,
+                "rejected_good": 321,
+                "miss_pct": 68.2083
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1795,
+                "rejected_good": 179,
+                "miss_pct": 66.4815
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1916,
+                "rejected_good": 0,
+                "miss_pct": 63.8667
+              }
+            }
+          },
+          "dwell": {
+            "fixed": {
+              "released": 1466,
+              "miss": 1001,
+              "rejected_good": 619,
+              "miss_pct": 68.281
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 1028,
+              "rejected_good": 608,
+              "miss_pct": 68.5333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 209,
+                "rejected_good": 993,
+                "miss_pct": 69.6667
+              },
+              "20": {
+                "released": 600,
+                "miss": 416,
+                "rejected_good": 900,
+                "miss_pct": 69.3333
+              },
+              "30": {
+                "released": 900,
+                "miss": 627,
+                "rejected_good": 811,
+                "miss_pct": 69.6667
+              },
+              "40": {
+                "released": 1200,
+                "miss": 833,
+                "rejected_good": 717,
+                "miss_pct": 69.4167
+              },
+              "50": {
+                "released": 1500,
+                "miss": 1026,
+                "rejected_good": 610,
+                "miss_pct": 68.4
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1225,
+                "rejected_good": 509,
+                "miss_pct": 68.0556
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1411,
+                "rejected_good": 395,
+                "miss_pct": 67.1905
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1596,
+                "rejected_good": 280,
+                "miss_pct": 66.5
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1757,
+                "rejected_good": 141,
+                "miss_pct": 65.0741
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1916,
+                "rejected_good": 0,
+                "miss_pct": 63.8667
+              }
+            }
+          },
+          "linear": {
+            "fixed": {
+              "released": 1457,
+              "miss": 995,
+              "rejected_good": 622,
+              "miss_pct": 68.291
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 1024,
+              "rejected_good": 604,
+              "miss_pct": 68.2667
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 207,
+                "rejected_good": 991,
+                "miss_pct": 69.0
+              },
+              "20": {
+                "released": 600,
+                "miss": 429,
+                "rejected_good": 913,
+                "miss_pct": 71.5
+              },
+              "30": {
+                "released": 900,
+                "miss": 625,
+                "rejected_good": 809,
+                "miss_pct": 69.4444
+              },
+              "40": {
+                "released": 1200,
+                "miss": 828,
+                "rejected_good": 712,
+                "miss_pct": 69.0
+              },
+              "50": {
+                "released": 1500,
+                "miss": 1022,
+                "rejected_good": 606,
+                "miss_pct": 68.1333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1203,
+                "rejected_good": 487,
+                "miss_pct": 66.8333
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1383,
+                "rejected_good": 367,
+                "miss_pct": 65.8571
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1561,
+                "rejected_good": 245,
+                "miss_pct": 65.0417
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1744,
+                "rejected_good": 128,
+                "miss_pct": 64.5926
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1916,
+                "rejected_good": 0,
+                "miss_pct": 63.8667
+              }
+            }
+          },
+          "learned": {
+            "fixed": {
+              "released": 1539,
+              "miss": 483,
+              "rejected_good": 28,
+              "miss_pct": 31.384
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 454,
+              "rejected_good": 34,
+              "miss_pct": 30.2667
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 4,
+                "rejected_good": 788,
+                "miss_pct": 1.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 20,
+                "rejected_good": 504,
+                "miss_pct": 3.3333
+              },
+              "30": {
+                "released": 900,
+                "miss": 84,
+                "rejected_good": 268,
+                "miss_pct": 9.3333
+              },
+              "40": {
+                "released": 1200,
+                "miss": 227,
+                "rejected_good": 111,
+                "miss_pct": 18.9167
+              },
+              "50": {
+                "released": 1500,
+                "miss": 451,
+                "rejected_good": 35,
+                "miss_pct": 30.0667
+              },
+              "60": {
+                "released": 1800,
+                "miss": 722,
+                "rejected_good": 6,
+                "miss_pct": 40.1111
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1020,
+                "rejected_good": 4,
+                "miss_pct": 48.5714
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1316,
+                "rejected_good": 0,
+                "miss_pct": 54.8333
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1616,
+                "rejected_good": 0,
+                "miss_pct": 59.8519
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1916,
+                "rejected_good": 0,
+                "miss_pct": 63.8667
+              }
+            }
+          },
+          "pooled": {
+            "fixed": {
+              "released": 1499,
+              "miss": 882,
+              "rejected_good": 467,
+              "miss_pct": 58.8392
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 883,
+              "rejected_good": 463,
+              "miss_pct": 58.8667
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 163,
+                "rejected_good": 947,
+                "miss_pct": 54.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 326,
+                "rejected_good": 810,
+                "miss_pct": 54.3333
+              },
+              "30": {
+                "released": 900,
+                "miss": 495,
+                "rejected_good": 679,
+                "miss_pct": 55.0
+              },
+              "40": {
+                "released": 1200,
+                "miss": 683,
+                "rejected_good": 567,
+                "miss_pct": 56.9167
+              },
+              "50": {
+                "released": 1500,
+                "miss": 882,
+                "rejected_good": 466,
+                "miss_pct": 58.8
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1075,
+                "rejected_good": 359,
+                "miss_pct": 59.7222
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1273,
+                "rejected_good": 257,
+                "miss_pct": 60.619
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1476,
+                "rejected_good": 160,
+                "miss_pct": 61.5
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1698,
+                "rejected_good": 82,
+                "miss_pct": 62.8889
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1916,
+                "rejected_good": 0,
+                "miss_pct": 63.8667
+              }
+            }
+          },
+          "refit": {
+            "fixed": {
+              "released": 1539,
+              "miss": 483,
+              "rejected_good": 28,
+              "miss_pct": 31.384
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 454,
+              "rejected_good": 34,
+              "miss_pct": 30.2667
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 4,
+                "rejected_good": 788,
+                "miss_pct": 1.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 20,
+                "rejected_good": 504,
+                "miss_pct": 3.3333
+              },
+              "30": {
+                "released": 900,
+                "miss": 84,
+                "rejected_good": 268,
+                "miss_pct": 9.3333
+              },
+              "40": {
+                "released": 1200,
+                "miss": 227,
+                "rejected_good": 111,
+                "miss_pct": 18.9167
+              },
+              "50": {
+                "released": 1500,
+                "miss": 451,
+                "rejected_good": 35,
+                "miss_pct": 30.0667
+              },
+              "60": {
+                "released": 1800,
+                "miss": 722,
+                "rejected_good": 6,
+                "miss_pct": 40.1111
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1020,
+                "rejected_good": 4,
+                "miss_pct": 48.5714
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1316,
+                "rejected_good": 0,
+                "miss_pct": 54.8333
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1616,
+                "rejected_good": 0,
+                "miss_pct": 59.8519
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1916,
+                "rejected_good": 0,
+                "miss_pct": 63.8667
+              }
+            }
+          }
+        }
+      },
+      "paired_delta_pp": {
+        "learned-latest": [
+          -34.933,
+          -37.135,
+          -32.6
+        ],
+        "learned-dwell": [
+          -38.0,
+          -40.467,
+          -35.667
+        ],
+        "refit-learned": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pooled-learned": [
+          24.933,
+          22.667,
+          26.933
+        ],
+        "pooled-dwell": [
+          -13.067,
+          -15.267,
+          -11.4
+        ]
+      }
+    },
+    "middle": {
+      "k": 65,
+      "all": {
+        "released": 3000,
+        "miss": 1896,
+        "rejected_good": 0,
+        "miss_pct": 63.2
+      },
+      "dt_check": {
+        "n": 3000,
+        "changed": 6,
+        "max_end_delta_mm": 5.911820089206976
+      },
+      "lag_ms": {
+        "0": {
+          "latest": {
+            "fixed": {
+              "released": 1505,
+              "miss": 980,
+              "rejected_good": 579,
+              "miss_pct": 65.1163
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 978,
+              "rejected_good": 580,
+              "miss_pct": 65.2
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 183,
+                "rejected_good": 987,
+                "miss_pct": 61.0
+              },
+              "20": {
+                "released": 600,
+                "miss": 382,
+                "rejected_good": 886,
+                "miss_pct": 63.6667
+              },
+              "30": {
+                "released": 900,
+                "miss": 588,
+                "rejected_good": 792,
+                "miss_pct": 65.3333
+              },
+              "40": {
+                "released": 1200,
+                "miss": 792,
+                "rejected_good": 696,
+                "miss_pct": 66.0
+              },
+              "50": {
+                "released": 1500,
+                "miss": 976,
+                "rejected_good": 580,
+                "miss_pct": 65.0667
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1166,
+                "rejected_good": 470,
+                "miss_pct": 64.7778
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1365,
+                "rejected_good": 369,
+                "miss_pct": 65.0
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1558,
+                "rejected_good": 262,
+                "miss_pct": 64.9167
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1733,
+                "rejected_good": 137,
+                "miss_pct": 64.1852
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1896,
+                "rejected_good": 0,
+                "miss_pct": 63.2
+              }
+            }
+          },
+          "dwell": {
+            "fixed": {
+              "released": 1630,
+              "miss": 1039,
+              "rejected_good": 513,
+              "miss_pct": 63.7423
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 957,
+              "rejected_good": 559,
+              "miss_pct": 63.8
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 171,
+                "rejected_good": 975,
+                "miss_pct": 57.0
+              },
+              "20": {
+                "released": 600,
+                "miss": 346,
+                "rejected_good": 850,
+                "miss_pct": 57.6667
+              },
+              "30": {
+                "released": 900,
+                "miss": 541,
+                "rejected_good": 745,
+                "miss_pct": 60.1111
+              },
+              "40": {
+                "released": 1200,
+                "miss": 755,
+                "rejected_good": 659,
+                "miss_pct": 62.9167
+              },
+              "50": {
+                "released": 1500,
+                "miss": 954,
+                "rejected_good": 558,
+                "miss_pct": 63.6
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1148,
+                "rejected_good": 452,
+                "miss_pct": 63.7778
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1360,
+                "rejected_good": 364,
+                "miss_pct": 64.7619
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1542,
+                "rejected_good": 246,
+                "miss_pct": 64.25
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1722,
+                "rejected_good": 126,
+                "miss_pct": 63.7778
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1896,
+                "rejected_good": 0,
+                "miss_pct": 63.2
+              }
+            }
+          },
+          "linear": {
+            "fixed": {
+              "released": 1401,
+              "miss": 920,
+              "rejected_good": 623,
+              "miss_pct": 65.6674
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 983,
+              "rejected_good": 585,
+              "miss_pct": 65.5333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 199,
+                "rejected_good": 1003,
+                "miss_pct": 66.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 400,
+                "rejected_good": 904,
+                "miss_pct": 66.6667
+              },
+              "30": {
+                "released": 900,
+                "miss": 595,
+                "rejected_good": 799,
+                "miss_pct": 66.1111
+              },
+              "40": {
+                "released": 1200,
+                "miss": 792,
+                "rejected_good": 696,
+                "miss_pct": 66.0
+              },
+              "50": {
+                "released": 1500,
+                "miss": 980,
+                "rejected_good": 584,
+                "miss_pct": 65.3333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1175,
+                "rejected_good": 479,
+                "miss_pct": 65.2778
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1373,
+                "rejected_good": 377,
+                "miss_pct": 65.381
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1549,
+                "rejected_good": 253,
+                "miss_pct": 64.5417
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1732,
+                "rejected_good": 136,
+                "miss_pct": 64.1481
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1896,
+                "rejected_good": 0,
+                "miss_pct": 63.2
+              }
+            }
+          },
+          "learned": {
+            "fixed": {
+              "released": 1149,
+              "miss": 372,
+              "rejected_good": 327,
+              "miss_pct": 32.376
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 575,
+              "rejected_good": 177,
+              "miss_pct": 38.3333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 55,
+                "rejected_good": 859,
+                "miss_pct": 18.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 136,
+                "rejected_good": 640,
+                "miss_pct": 22.6667
+              },
+              "30": {
+                "released": 900,
+                "miss": 247,
+                "rejected_good": 451,
+                "miss_pct": 27.4444
+              },
+              "40": {
+                "released": 1200,
+                "miss": 401,
+                "rejected_good": 305,
+                "miss_pct": 33.4167
+              },
+              "50": {
+                "released": 1500,
+                "miss": 573,
+                "rejected_good": 177,
+                "miss_pct": 38.2
+              },
+              "60": {
+                "released": 1800,
+                "miss": 804,
+                "rejected_good": 108,
+                "miss_pct": 44.6667
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1052,
+                "rejected_good": 56,
+                "miss_pct": 50.0952
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1319,
+                "rejected_good": 23,
+                "miss_pct": 54.9583
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1600,
+                "rejected_good": 4,
+                "miss_pct": 59.2593
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1896,
+                "rejected_good": 0,
+                "miss_pct": 63.2
+              }
+            }
+          },
+          "pooled": {
+            "fixed": {
+              "released": 1598,
+              "miss": 598,
+              "rejected_good": 104,
+              "miss_pct": 37.4218
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 531,
+              "rejected_good": 133,
+              "miss_pct": 35.4
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 18,
+                "rejected_good": 822,
+                "miss_pct": 6.0
+              },
+              "20": {
+                "released": 600,
+                "miss": 83,
+                "rejected_good": 587,
+                "miss_pct": 13.8333
+              },
+              "30": {
+                "released": 900,
+                "miss": 184,
+                "rejected_good": 388,
+                "miss_pct": 20.4444
+              },
+              "40": {
+                "released": 1200,
+                "miss": 336,
+                "rejected_good": 240,
+                "miss_pct": 28.0
+              },
+              "50": {
+                "released": 1500,
+                "miss": 528,
+                "rejected_good": 132,
+                "miss_pct": 35.2
+              },
+              "60": {
+                "released": 1800,
+                "miss": 763,
+                "rejected_good": 67,
+                "miss_pct": 42.3889
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1028,
+                "rejected_good": 32,
+                "miss_pct": 48.9524
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1307,
+                "rejected_good": 11,
+                "miss_pct": 54.4583
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1599,
+                "rejected_good": 3,
+                "miss_pct": 59.2222
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1896,
+                "rejected_good": 0,
+                "miss_pct": 63.2
+              }
+            }
+          },
+          "refit": {
+            "fixed": {
+              "released": 1501,
+              "miss": 416,
+              "rejected_good": 19,
+              "miss_pct": 27.7149
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 417,
+              "rejected_good": 19,
+              "miss_pct": 27.8
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 0,
+                "rejected_good": 804,
+                "miss_pct": 0.0
+              },
+              "20": {
+                "released": 600,
+                "miss": 7,
+                "rejected_good": 511,
+                "miss_pct": 1.1667
+              },
+              "30": {
+                "released": 900,
+                "miss": 40,
+                "rejected_good": 244,
+                "miss_pct": 4.4444
+              },
+              "40": {
+                "released": 1200,
+                "miss": 177,
+                "rejected_good": 81,
+                "miss_pct": 14.75
+              },
+              "50": {
+                "released": 1500,
+                "miss": 415,
+                "rejected_good": 19,
+                "miss_pct": 27.6667
+              },
+              "60": {
+                "released": 1800,
+                "miss": 698,
+                "rejected_good": 2,
+                "miss_pct": 38.7778
+              },
+              "70": {
+                "released": 2100,
+                "miss": 996,
+                "rejected_good": 0,
+                "miss_pct": 47.4286
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1296,
+                "rejected_good": 0,
+                "miss_pct": 54.0
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1596,
+                "rejected_good": 0,
+                "miss_pct": 59.1111
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1896,
+                "rejected_good": 0,
+                "miss_pct": 63.2
+              }
+            }
+          }
+        },
+        "20": {
+          "latest": {
+            "fixed": {
+              "released": 1471,
+              "miss": 1006,
+              "rejected_good": 639,
+              "miss_pct": 68.3889
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 1030,
+              "rejected_good": 632,
+              "miss_pct": 68.6667
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 212,
+                "rejected_good": 1016,
+                "miss_pct": 70.6667
+              },
+              "20": {
+                "released": 600,
+                "miss": 427,
+                "rejected_good": 931,
+                "miss_pct": 71.1667
+              },
+              "30": {
+                "released": 900,
+                "miss": 643,
+                "rejected_good": 847,
+                "miss_pct": 71.4444
+              },
+              "40": {
+                "released": 1200,
+                "miss": 837,
+                "rejected_good": 741,
+                "miss_pct": 69.75
+              },
+              "50": {
+                "released": 1500,
+                "miss": 1028,
+                "rejected_good": 632,
+                "miss_pct": 68.5333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1236,
+                "rejected_good": 540,
+                "miss_pct": 68.6667
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1438,
+                "rejected_good": 442,
+                "miss_pct": 68.4762
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1600,
+                "rejected_good": 304,
+                "miss_pct": 66.6667
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1758,
+                "rejected_good": 162,
+                "miss_pct": 65.1111
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1896,
+                "rejected_good": 0,
+                "miss_pct": 63.2
+              }
+            }
+          },
+          "dwell": {
+            "fixed": {
+              "released": 1461,
+              "miss": 824,
+              "rejected_good": 467,
+              "miss_pct": 56.3997
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 853,
+              "rejected_good": 455,
+              "miss_pct": 56.8667
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 125,
+                "rejected_good": 929,
+                "miss_pct": 41.6667
+              },
+              "20": {
+                "released": 600,
+                "miss": 287,
+                "rejected_good": 791,
+                "miss_pct": 47.8333
+              },
+              "30": {
+                "released": 900,
+                "miss": 469,
+                "rejected_good": 673,
+                "miss_pct": 52.1111
+              },
+              "40": {
+                "released": 1200,
+                "miss": 660,
+                "rejected_good": 564,
+                "miss_pct": 55.0
+              },
+              "50": {
+                "released": 1500,
+                "miss": 852,
+                "rejected_good": 456,
+                "miss_pct": 56.8
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1063,
+                "rejected_good": 367,
+                "miss_pct": 59.0556
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1253,
+                "rejected_good": 257,
+                "miss_pct": 59.6667
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1442,
+                "rejected_good": 146,
+                "miss_pct": 60.0833
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1660,
+                "rejected_good": 64,
+                "miss_pct": 61.4815
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1896,
+                "rejected_good": 0,
+                "miss_pct": 63.2
+              }
+            }
+          },
+          "linear": {
+            "fixed": {
+              "released": 1138,
+              "miss": 761,
+              "rejected_good": 727,
+              "miss_pct": 66.8717
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 991,
+              "rejected_good": 593,
+              "miss_pct": 66.0667
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 220,
+                "rejected_good": 1024,
+                "miss_pct": 73.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 406,
+                "rejected_good": 910,
+                "miss_pct": 67.6667
+              },
+              "30": {
+                "released": 900,
+                "miss": 610,
+                "rejected_good": 814,
+                "miss_pct": 67.7778
+              },
+              "40": {
+                "released": 1200,
+                "miss": 798,
+                "rejected_good": 702,
+                "miss_pct": 66.5
+              },
+              "50": {
+                "released": 1500,
+                "miss": 989,
+                "rejected_good": 593,
+                "miss_pct": 65.9333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1178,
+                "rejected_good": 482,
+                "miss_pct": 65.4444
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1368,
+                "rejected_good": 372,
+                "miss_pct": 65.1429
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1550,
+                "rejected_good": 254,
+                "miss_pct": 64.5833
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1724,
+                "rejected_good": 128,
+                "miss_pct": 63.8519
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1896,
+                "rejected_good": 0,
+                "miss_pct": 63.2
+              }
+            }
+          },
+          "learned": {
+            "fixed": {
+              "released": 1058,
+              "miss": 493,
+              "rejected_good": 539,
+              "miss_pct": 46.5974
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 762,
+              "rejected_good": 364,
+              "miss_pct": 50.8
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 118,
+                "rejected_good": 922,
+                "miss_pct": 39.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 257,
+                "rejected_good": 761,
+                "miss_pct": 42.8333
+              },
+              "30": {
+                "released": 900,
+                "miss": 400,
+                "rejected_good": 604,
+                "miss_pct": 44.4444
+              },
+              "40": {
+                "released": 1200,
+                "miss": 583,
+                "rejected_good": 487,
+                "miss_pct": 48.5833
+              },
+              "50": {
+                "released": 1500,
+                "miss": 758,
+                "rejected_good": 362,
+                "miss_pct": 50.5333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 955,
+                "rejected_good": 259,
+                "miss_pct": 53.0556
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1171,
+                "rejected_good": 175,
+                "miss_pct": 55.7619
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1388,
+                "rejected_good": 92,
+                "miss_pct": 57.8333
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1636,
+                "rejected_good": 40,
+                "miss_pct": 60.5926
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1896,
+                "rejected_good": 0,
+                "miss_pct": 63.2
+              }
+            }
+          },
+          "pooled": {
+            "fixed": {
+              "released": 1628,
+              "miss": 611,
+              "rejected_good": 87,
+              "miss_pct": 37.5307
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 518,
+              "rejected_good": 120,
+              "miss_pct": 34.5333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 16,
+                "rejected_good": 820,
+                "miss_pct": 5.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 70,
+                "rejected_good": 574,
+                "miss_pct": 11.6667
+              },
+              "30": {
+                "released": 900,
+                "miss": 184,
+                "rejected_good": 388,
+                "miss_pct": 20.4444
+              },
+              "40": {
+                "released": 1200,
+                "miss": 331,
+                "rejected_good": 235,
+                "miss_pct": 27.5833
+              },
+              "50": {
+                "released": 1500,
+                "miss": 516,
+                "rejected_good": 120,
+                "miss_pct": 34.4
+              },
+              "60": {
+                "released": 1800,
+                "miss": 756,
+                "rejected_good": 60,
+                "miss_pct": 42.0
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1014,
+                "rejected_good": 18,
+                "miss_pct": 48.2857
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1304,
+                "rejected_good": 8,
+                "miss_pct": 54.3333
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1596,
+                "rejected_good": 0,
+                "miss_pct": 59.1111
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1896,
+                "rejected_good": 0,
+                "miss_pct": 63.2
+              }
+            }
+          },
+          "refit": {
+            "fixed": {
+              "released": 1498,
+              "miss": 400,
+              "rejected_good": 6,
+              "miss_pct": 26.7023
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 404,
+              "rejected_good": 6,
+              "miss_pct": 26.9333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 0,
+                "rejected_good": 804,
+                "miss_pct": 0.0
+              },
+              "20": {
+                "released": 600,
+                "miss": 1,
+                "rejected_good": 505,
+                "miss_pct": 0.1667
+              },
+              "30": {
+                "released": 900,
+                "miss": 42,
+                "rejected_good": 246,
+                "miss_pct": 4.6667
+              },
+              "40": {
+                "released": 1200,
+                "miss": 165,
+                "rejected_good": 69,
+                "miss_pct": 13.75
+              },
+              "50": {
+                "released": 1500,
+                "miss": 402,
+                "rejected_good": 6,
+                "miss_pct": 26.8
+              },
+              "60": {
+                "released": 1800,
+                "miss": 697,
+                "rejected_good": 1,
+                "miss_pct": 38.7222
+              },
+              "70": {
+                "released": 2100,
+                "miss": 996,
+                "rejected_good": 0,
+                "miss_pct": 47.4286
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1296,
+                "rejected_good": 0,
+                "miss_pct": 54.0
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1596,
+                "rejected_good": 0,
+                "miss_pct": 59.1111
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1896,
+                "rejected_good": 0,
+                "miss_pct": 63.2
+              }
+            }
+          }
+        },
+        "40": {
+          "latest": {
+            "fixed": {
+              "released": 1602,
+              "miss": 1075,
+              "rejected_good": 577,
+              "miss_pct": 67.1036
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 1001,
+              "rejected_good": 603,
+              "miss_pct": 66.7333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 189,
+                "rejected_good": 993,
+                "miss_pct": 63.0
+              },
+              "20": {
+                "released": 600,
+                "miss": 403,
+                "rejected_good": 907,
+                "miss_pct": 67.1667
+              },
+              "30": {
+                "released": 900,
+                "miss": 599,
+                "rejected_good": 803,
+                "miss_pct": 66.5556
+              },
+              "40": {
+                "released": 1200,
+                "miss": 807,
+                "rejected_good": 711,
+                "miss_pct": 67.25
+              },
+              "50": {
+                "released": 1500,
+                "miss": 1000,
+                "rejected_good": 604,
+                "miss_pct": 66.6667
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1199,
+                "rejected_good": 503,
+                "miss_pct": 66.6111
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1392,
+                "rejected_good": 396,
+                "miss_pct": 66.2857
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1579,
+                "rejected_good": 283,
+                "miss_pct": 65.7917
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1747,
+                "rejected_good": 151,
+                "miss_pct": 64.7037
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1896,
+                "rejected_good": 0,
+                "miss_pct": 63.2
+              }
+            }
+          },
+          "dwell": {
+            "fixed": {
+              "released": 1501,
+              "miss": 711,
+              "rejected_good": 314,
+              "miss_pct": 47.3684
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 711,
+              "rejected_good": 313,
+              "miss_pct": 47.4
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 71,
+                "rejected_good": 875,
+                "miss_pct": 23.6667
+              },
+              "20": {
+                "released": 600,
+                "miss": 189,
+                "rejected_good": 693,
+                "miss_pct": 31.5
+              },
+              "30": {
+                "released": 900,
+                "miss": 336,
+                "rejected_good": 540,
+                "miss_pct": 37.3333
+              },
+              "40": {
+                "released": 1200,
+                "miss": 516,
+                "rejected_good": 420,
+                "miss_pct": 43.0
+              },
+              "50": {
+                "released": 1500,
+                "miss": 710,
+                "rejected_good": 314,
+                "miss_pct": 47.3333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 913,
+                "rejected_good": 217,
+                "miss_pct": 50.7222
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1130,
+                "rejected_good": 134,
+                "miss_pct": 53.8095
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1360,
+                "rejected_good": 64,
+                "miss_pct": 56.6667
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1616,
+                "rejected_good": 20,
+                "miss_pct": 59.8519
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1896,
+                "rejected_good": 0,
+                "miss_pct": 63.2
+              }
+            }
+          },
+          "linear": {
+            "fixed": {
+              "released": 1283,
+              "miss": 851,
+              "rejected_good": 672,
+              "miss_pct": 66.3289
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 986,
+              "rejected_good": 588,
+              "miss_pct": 65.7333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 202,
+                "rejected_good": 1006,
+                "miss_pct": 67.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 413,
+                "rejected_good": 917,
+                "miss_pct": 68.8333
+              },
+              "30": {
+                "released": 900,
+                "miss": 609,
+                "rejected_good": 813,
+                "miss_pct": 67.6667
+              },
+              "40": {
+                "released": 1200,
+                "miss": 808,
+                "rejected_good": 712,
+                "miss_pct": 67.3333
+              },
+              "50": {
+                "released": 1500,
+                "miss": 985,
+                "rejected_good": 589,
+                "miss_pct": 65.6667
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1162,
+                "rejected_good": 466,
+                "miss_pct": 64.5556
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1343,
+                "rejected_good": 347,
+                "miss_pct": 63.9524
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1526,
+                "rejected_good": 230,
+                "miss_pct": 63.5833
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1704,
+                "rejected_good": 108,
+                "miss_pct": 63.1111
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1896,
+                "rejected_good": 0,
+                "miss_pct": 63.2
+              }
+            }
+          },
+          "learned": {
+            "fixed": {
+              "released": 1070,
+              "miss": 627,
+              "rejected_good": 661,
+              "miss_pct": 58.5981
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 917,
+              "rejected_good": 519,
+              "miss_pct": 61.1333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 171,
+                "rejected_good": 975,
+                "miss_pct": 57.0
+              },
+              "20": {
+                "released": 600,
+                "miss": 346,
+                "rejected_good": 850,
+                "miss_pct": 57.6667
+              },
+              "30": {
+                "released": 900,
+                "miss": 523,
+                "rejected_good": 727,
+                "miss_pct": 58.1111
+              },
+              "40": {
+                "released": 1200,
+                "miss": 712,
+                "rejected_good": 616,
+                "miss_pct": 59.3333
+              },
+              "50": {
+                "released": 1500,
+                "miss": 915,
+                "rejected_good": 519,
+                "miss_pct": 61.0
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1102,
+                "rejected_good": 406,
+                "miss_pct": 61.2222
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1290,
+                "rejected_good": 294,
+                "miss_pct": 61.4286
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1479,
+                "rejected_good": 183,
+                "miss_pct": 61.625
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1690,
+                "rejected_good": 94,
+                "miss_pct": 62.5926
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1896,
+                "rejected_good": 0,
+                "miss_pct": 63.2
+              }
+            }
+          },
+          "pooled": {
+            "fixed": {
+              "released": 1566,
+              "miss": 495,
+              "rejected_good": 33,
+              "miss_pct": 31.6092
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 446,
+              "rejected_good": 48,
+              "miss_pct": 29.7333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 2,
+                "rejected_good": 806,
+                "miss_pct": 0.6667
+              },
+              "20": {
+                "released": 600,
+                "miss": 17,
+                "rejected_good": 521,
+                "miss_pct": 2.8333
+              },
+              "30": {
+                "released": 900,
+                "miss": 86,
+                "rejected_good": 290,
+                "miss_pct": 9.5556
+              },
+              "40": {
+                "released": 1200,
+                "miss": 223,
+                "rejected_good": 127,
+                "miss_pct": 18.5833
+              },
+              "50": {
+                "released": 1500,
+                "miss": 443,
+                "rejected_good": 47,
+                "miss_pct": 29.5333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 708,
+                "rejected_good": 12,
+                "miss_pct": 39.3333
+              },
+              "70": {
+                "released": 2100,
+                "miss": 998,
+                "rejected_good": 2,
+                "miss_pct": 47.5238
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1296,
+                "rejected_good": 0,
+                "miss_pct": 54.0
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1596,
+                "rejected_good": 0,
+                "miss_pct": 59.1111
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1896,
+                "rejected_good": 0,
+                "miss_pct": 63.2
+              }
+            }
+          },
+          "refit": {
+            "fixed": {
+              "released": 1474,
+              "miss": 372,
+              "rejected_good": 2,
+              "miss_pct": 25.2374
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 400,
+              "rejected_good": 2,
+              "miss_pct": 26.6667
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 0,
+                "rejected_good": 804,
+                "miss_pct": 0.0
+              },
+              "20": {
+                "released": 600,
+                "miss": 0,
+                "rejected_good": 504,
+                "miss_pct": 0.0
+              },
+              "30": {
+                "released": 900,
+                "miss": 10,
+                "rejected_good": 214,
+                "miss_pct": 1.1111
+              },
+              "40": {
+                "released": 1200,
+                "miss": 130,
+                "rejected_good": 34,
+                "miss_pct": 10.8333
+              },
+              "50": {
+                "released": 1500,
+                "miss": 398,
+                "rejected_good": 2,
+                "miss_pct": 26.5333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 696,
+                "rejected_good": 0,
+                "miss_pct": 38.6667
+              },
+              "70": {
+                "released": 2100,
+                "miss": 996,
+                "rejected_good": 0,
+                "miss_pct": 47.4286
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1296,
+                "rejected_good": 0,
+                "miss_pct": 54.0
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1596,
+                "rejected_good": 0,
+                "miss_pct": 59.1111
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1896,
+                "rejected_good": 0,
+                "miss_pct": 63.2
+              }
+            }
+          }
+        }
+      },
+      "paired_delta_pp": {
+        "learned-latest": [
+          -18.0,
+          -20.6,
+          -15.733
+        ],
+        "learned-dwell": [
+          -6.267,
+          -8.867,
+          -4.067
+        ],
+        "refit-learned": [
+          -23.733,
+          -25.6,
+          -21.465
+        ],
+        "pooled-learned": [
+          -16.133,
+          -17.667,
+          -14.065
+        ],
+        "pooled-dwell": [
+          -22.4,
+          -24.4,
+          -20.133
+        ]
+      }
+    },
+    "stiff": {
+      "k": 90,
+      "all": {
+        "released": 3000,
+        "miss": 1873,
+        "rejected_good": 0,
+        "miss_pct": 62.4333
+      },
+      "dt_check": {
+        "n": 3000,
+        "changed": 5,
+        "max_end_delta_mm": 5.961644736728938
+      },
+      "lag_ms": {
+        "0": {
+          "latest": {
+            "fixed": {
+              "released": 1692,
+              "miss": 1071,
+              "rejected_good": 506,
+              "miss_pct": 63.2979
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 945,
+              "rejected_good": 571,
+              "miss_pct": 63.0
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 161,
+                "rejected_good": 988,
+                "miss_pct": 53.6667
+              },
+              "20": {
+                "released": 600,
+                "miss": 348,
+                "rejected_good": 875,
+                "miss_pct": 58.0
+              },
+              "30": {
+                "released": 900,
+                "miss": 551,
+                "rejected_good": 778,
+                "miss_pct": 61.2222
+              },
+              "40": {
+                "released": 1200,
+                "miss": 748,
+                "rejected_good": 675,
+                "miss_pct": 62.3333
+              },
+              "50": {
+                "released": 1500,
+                "miss": 943,
+                "rejected_good": 570,
+                "miss_pct": 62.8667
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1142,
+                "rejected_good": 469,
+                "miss_pct": 63.4444
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1327,
+                "rejected_good": 354,
+                "miss_pct": 63.1905
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1518,
+                "rejected_good": 245,
+                "miss_pct": 63.25
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1712,
+                "rejected_good": 139,
+                "miss_pct": 63.4074
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1873,
+                "rejected_good": 0,
+                "miss_pct": 62.4333
+              }
+            }
+          },
+          "dwell": {
+            "fixed": {
+              "released": 1724,
+              "miss": 1061,
+              "rejected_good": 464,
+              "miss_pct": 61.5429
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 905,
+              "rejected_good": 531,
+              "miss_pct": 60.3333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 127,
+                "rejected_good": 954,
+                "miss_pct": 42.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 294,
+                "rejected_good": 821,
+                "miss_pct": 49.0
+              },
+              "30": {
+                "released": 900,
+                "miss": 485,
+                "rejected_good": 712,
+                "miss_pct": 53.8889
+              },
+              "40": {
+                "released": 1200,
+                "miss": 687,
+                "rejected_good": 614,
+                "miss_pct": 57.25
+              },
+              "50": {
+                "released": 1500,
+                "miss": 903,
+                "rejected_good": 530,
+                "miss_pct": 60.2
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1114,
+                "rejected_good": 441,
+                "miss_pct": 61.8889
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1306,
+                "rejected_good": 333,
+                "miss_pct": 62.1905
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1495,
+                "rejected_good": 222,
+                "miss_pct": 62.2917
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1694,
+                "rejected_good": 121,
+                "miss_pct": 62.7407
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1873,
+                "rejected_good": 0,
+                "miss_pct": 62.4333
+              }
+            }
+          },
+          "linear": {
+            "fixed": {
+              "released": 1669,
+              "miss": 1118,
+              "rejected_good": 576,
+              "miss_pct": 66.9862
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 1012,
+              "rejected_good": 638,
+              "miss_pct": 67.4667
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 207,
+                "rejected_good": 1034,
+                "miss_pct": 69.0
+              },
+              "20": {
+                "released": 600,
+                "miss": 419,
+                "rejected_good": 946,
+                "miss_pct": 69.8333
+              },
+              "30": {
+                "released": 900,
+                "miss": 619,
+                "rejected_good": 846,
+                "miss_pct": 68.7778
+              },
+              "40": {
+                "released": 1200,
+                "miss": 813,
+                "rejected_good": 740,
+                "miss_pct": 67.75
+              },
+              "50": {
+                "released": 1500,
+                "miss": 1009,
+                "rejected_good": 636,
+                "miss_pct": 67.2667
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1204,
+                "rejected_good": 531,
+                "miss_pct": 66.8889
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1378,
+                "rejected_good": 405,
+                "miss_pct": 65.619
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1569,
+                "rejected_good": 296,
+                "miss_pct": 65.375
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1723,
+                "rejected_good": 150,
+                "miss_pct": 63.8148
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1873,
+                "rejected_good": 0,
+                "miss_pct": 62.4333
+              }
+            }
+          },
+          "learned": {
+            "fixed": {
+              "released": 642,
+              "miss": 276,
+              "rejected_good": 761,
+              "miss_pct": 42.9907
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 749,
+              "rejected_good": 375,
+              "miss_pct": 49.9333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 134,
+                "rejected_good": 961,
+                "miss_pct": 44.6667
+              },
+              "20": {
+                "released": 600,
+                "miss": 256,
+                "rejected_good": 783,
+                "miss_pct": 42.6667
+              },
+              "30": {
+                "released": 900,
+                "miss": 403,
+                "rejected_good": 630,
+                "miss_pct": 44.7778
+              },
+              "40": {
+                "released": 1200,
+                "miss": 562,
+                "rejected_good": 489,
+                "miss_pct": 46.8333
+              },
+              "50": {
+                "released": 1500,
+                "miss": 747,
+                "rejected_good": 374,
+                "miss_pct": 49.8
+              },
+              "60": {
+                "released": 1800,
+                "miss": 942,
+                "rejected_good": 269,
+                "miss_pct": 52.3333
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1149,
+                "rejected_good": 176,
+                "miss_pct": 54.7143
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1369,
+                "rejected_good": 96,
+                "miss_pct": 57.0417
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1607,
+                "rejected_good": 34,
+                "miss_pct": 59.5185
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1873,
+                "rejected_good": 0,
+                "miss_pct": 62.4333
+              }
+            }
+          },
+          "pooled": {
+            "fixed": {
+              "released": 1206,
+              "miss": 366,
+              "rejected_good": 287,
+              "miss_pct": 30.3483
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 565,
+              "rejected_good": 191,
+              "miss_pct": 37.6667
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 39,
+                "rejected_good": 866,
+                "miss_pct": 13.0
+              },
+              "20": {
+                "released": 600,
+                "miss": 116,
+                "rejected_good": 643,
+                "miss_pct": 19.3333
+              },
+              "30": {
+                "released": 900,
+                "miss": 228,
+                "rejected_good": 455,
+                "miss_pct": 25.3333
+              },
+              "40": {
+                "released": 1200,
+                "miss": 364,
+                "rejected_good": 291,
+                "miss_pct": 30.3333
+              },
+              "50": {
+                "released": 1500,
+                "miss": 562,
+                "rejected_good": 189,
+                "miss_pct": 37.4667
+              },
+              "60": {
+                "released": 1800,
+                "miss": 778,
+                "rejected_good": 105,
+                "miss_pct": 43.2222
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1021,
+                "rejected_good": 48,
+                "miss_pct": 48.619
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1290,
+                "rejected_good": 17,
+                "miss_pct": 53.75
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1576,
+                "rejected_good": 3,
+                "miss_pct": 58.3704
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1873,
+                "rejected_good": 0,
+                "miss_pct": 62.4333
+              }
+            }
+          },
+          "refit": {
+            "fixed": {
+              "released": 1438,
+              "miss": 322,
+              "rejected_good": 11,
+              "miss_pct": 22.3922
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 382,
+              "rejected_good": 8,
+              "miss_pct": 25.4667
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 0,
+                "rejected_good": 827,
+                "miss_pct": 0.0
+              },
+              "20": {
+                "released": 600,
+                "miss": 1,
+                "rejected_good": 528,
+                "miss_pct": 0.1667
+              },
+              "30": {
+                "released": 900,
+                "miss": 19,
+                "rejected_good": 246,
+                "miss_pct": 2.1111
+              },
+              "40": {
+                "released": 1200,
+                "miss": 132,
+                "rejected_good": 59,
+                "miss_pct": 11.0
+              },
+              "50": {
+                "released": 1500,
+                "miss": 381,
+                "rejected_good": 8,
+                "miss_pct": 25.4
+              },
+              "60": {
+                "released": 1800,
+                "miss": 674,
+                "rejected_good": 1,
+                "miss_pct": 37.4444
+              },
+              "70": {
+                "released": 2100,
+                "miss": 973,
+                "rejected_good": 0,
+                "miss_pct": 46.3333
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1273,
+                "rejected_good": 0,
+                "miss_pct": 53.0417
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1573,
+                "rejected_good": 0,
+                "miss_pct": 58.2593
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1873,
+                "rejected_good": 0,
+                "miss_pct": 62.4333
+              }
+            }
+          }
+        },
+        "20": {
+          "latest": {
+            "fixed": {
+              "released": 1517,
+              "miss": 1013,
+              "rejected_good": 623,
+              "miss_pct": 66.7765
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 1001,
+              "rejected_good": 627,
+              "miss_pct": 66.7333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 193,
+                "rejected_good": 1020,
+                "miss_pct": 64.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 394,
+                "rejected_good": 921,
+                "miss_pct": 65.6667
+              },
+              "30": {
+                "released": 900,
+                "miss": 613,
+                "rejected_good": 840,
+                "miss_pct": 68.1111
+              },
+              "40": {
+                "released": 1200,
+                "miss": 811,
+                "rejected_good": 738,
+                "miss_pct": 67.5833
+              },
+              "50": {
+                "released": 1500,
+                "miss": 1001,
+                "rejected_good": 628,
+                "miss_pct": 66.7333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1194,
+                "rejected_good": 521,
+                "miss_pct": 66.3333
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1403,
+                "rejected_good": 430,
+                "miss_pct": 66.8095
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1590,
+                "rejected_good": 317,
+                "miss_pct": 66.25
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1736,
+                "rejected_good": 163,
+                "miss_pct": 64.2963
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1873,
+                "rejected_good": 0,
+                "miss_pct": 62.4333
+              }
+            }
+          },
+          "dwell": {
+            "fixed": {
+              "released": 1507,
+              "miss": 777,
+              "rejected_good": 397,
+              "miss_pct": 51.5594
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 772,
+              "rejected_good": 398,
+              "miss_pct": 51.4667
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 31,
+                "rejected_good": 858,
+                "miss_pct": 10.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 161,
+                "rejected_good": 688,
+                "miss_pct": 26.8333
+              },
+              "30": {
+                "released": 900,
+                "miss": 337,
+                "rejected_good": 564,
+                "miss_pct": 37.4444
+              },
+              "40": {
+                "released": 1200,
+                "miss": 554,
+                "rejected_good": 481,
+                "miss_pct": 46.1667
+              },
+              "50": {
+                "released": 1500,
+                "miss": 772,
+                "rejected_good": 399,
+                "miss_pct": 51.4667
+              },
+              "60": {
+                "released": 1800,
+                "miss": 966,
+                "rejected_good": 293,
+                "miss_pct": 53.6667
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1186,
+                "rejected_good": 213,
+                "miss_pct": 56.4762
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1415,
+                "rejected_good": 142,
+                "miss_pct": 58.9583
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1643,
+                "rejected_good": 70,
+                "miss_pct": 60.8519
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1873,
+                "rejected_good": 0,
+                "miss_pct": 62.4333
+              }
+            }
+          },
+          "linear": {
+            "fixed": {
+              "released": 1158,
+              "miss": 776,
+              "rejected_good": 745,
+              "miss_pct": 67.0121
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 996,
+              "rejected_good": 622,
+              "miss_pct": 66.4
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 212,
+                "rejected_good": 1039,
+                "miss_pct": 70.6667
+              },
+              "20": {
+                "released": 600,
+                "miss": 408,
+                "rejected_good": 935,
+                "miss_pct": 68.0
+              },
+              "30": {
+                "released": 900,
+                "miss": 603,
+                "rejected_good": 830,
+                "miss_pct": 67.0
+              },
+              "40": {
+                "released": 1200,
+                "miss": 806,
+                "rejected_good": 733,
+                "miss_pct": 67.1667
+              },
+              "50": {
+                "released": 1500,
+                "miss": 995,
+                "rejected_good": 622,
+                "miss_pct": 66.3333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1175,
+                "rejected_good": 502,
+                "miss_pct": 65.2778
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1356,
+                "rejected_good": 383,
+                "miss_pct": 64.5714
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1516,
+                "rejected_good": 243,
+                "miss_pct": 63.1667
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1702,
+                "rejected_good": 129,
+                "miss_pct": 63.037
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1873,
+                "rejected_good": 0,
+                "miss_pct": 62.4333
+              }
+            }
+          },
+          "learned": {
+            "fixed": {
+              "released": 682,
+              "miss": 406,
+              "rejected_good": 851,
+              "miss_pct": 59.5308
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 902,
+              "rejected_good": 528,
+              "miss_pct": 60.1333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 179,
+                "rejected_good": 1006,
+                "miss_pct": 59.6667
+              },
+              "20": {
+                "released": 600,
+                "miss": 359,
+                "rejected_good": 886,
+                "miss_pct": 59.8333
+              },
+              "30": {
+                "released": 900,
+                "miss": 539,
+                "rejected_good": 766,
+                "miss_pct": 59.8889
+              },
+              "40": {
+                "released": 1200,
+                "miss": 709,
+                "rejected_good": 636,
+                "miss_pct": 59.0833
+              },
+              "50": {
+                "released": 1500,
+                "miss": 899,
+                "rejected_good": 526,
+                "miss_pct": 59.9333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1081,
+                "rejected_good": 408,
+                "miss_pct": 60.0556
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1271,
+                "rejected_good": 298,
+                "miss_pct": 60.5238
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1466,
+                "rejected_good": 193,
+                "miss_pct": 61.0833
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1661,
+                "rejected_good": 88,
+                "miss_pct": 61.5185
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1873,
+                "rejected_good": 0,
+                "miss_pct": 62.4333
+              }
+            }
+          },
+          "pooled": {
+            "fixed": {
+              "released": 1267,
+              "miss": 527,
+              "rejected_good": 387,
+              "miss_pct": 41.5943
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 675,
+              "rejected_good": 301,
+              "miss_pct": 45.0
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 77,
+                "rejected_good": 904,
+                "miss_pct": 25.6667
+              },
+              "20": {
+                "released": 600,
+                "miss": 212,
+                "rejected_good": 739,
+                "miss_pct": 35.3333
+              },
+              "30": {
+                "released": 900,
+                "miss": 343,
+                "rejected_good": 570,
+                "miss_pct": 38.1111
+              },
+              "40": {
+                "released": 1200,
+                "miss": 491,
+                "rejected_good": 418,
+                "miss_pct": 40.9167
+              },
+              "50": {
+                "released": 1500,
+                "miss": 672,
+                "rejected_good": 299,
+                "miss_pct": 44.8
+              },
+              "60": {
+                "released": 1800,
+                "miss": 871,
+                "rejected_good": 198,
+                "miss_pct": 48.3889
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1102,
+                "rejected_good": 129,
+                "miss_pct": 52.4762
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1340,
+                "rejected_good": 67,
+                "miss_pct": 55.8333
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1594,
+                "rejected_good": 21,
+                "miss_pct": 59.037
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1873,
+                "rejected_good": 0,
+                "miss_pct": 62.4333
+              }
+            }
+          },
+          "refit": {
+            "fixed": {
+              "released": 1422,
+              "miss": 301,
+              "rejected_good": 6,
+              "miss_pct": 21.1674
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 376,
+              "rejected_good": 2,
+              "miss_pct": 25.0667
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 0,
+                "rejected_good": 827,
+                "miss_pct": 0.0
+              },
+              "20": {
+                "released": 600,
+                "miss": 0,
+                "rejected_good": 527,
+                "miss_pct": 0.0
+              },
+              "30": {
+                "released": 900,
+                "miss": 2,
+                "rejected_good": 229,
+                "miss_pct": 0.2222
+              },
+              "40": {
+                "released": 1200,
+                "miss": 115,
+                "rejected_good": 42,
+                "miss_pct": 9.5833
+              },
+              "50": {
+                "released": 1500,
+                "miss": 375,
+                "rejected_good": 2,
+                "miss_pct": 25.0
+              },
+              "60": {
+                "released": 1800,
+                "miss": 673,
+                "rejected_good": 0,
+                "miss_pct": 37.3889
+              },
+              "70": {
+                "released": 2100,
+                "miss": 973,
+                "rejected_good": 0,
+                "miss_pct": 46.3333
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1273,
+                "rejected_good": 0,
+                "miss_pct": 53.0417
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1573,
+                "rejected_good": 0,
+                "miss_pct": 58.2593
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1873,
+                "rejected_good": 0,
+                "miss_pct": 62.4333
+              }
+            }
+          }
+        },
+        "40": {
+          "latest": {
+            "fixed": {
+              "released": 1534,
+              "miss": 977,
+              "rejected_good": 570,
+              "miss_pct": 63.6897
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 953,
+              "rejected_good": 579,
+              "miss_pct": 63.5333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 197,
+                "rejected_good": 1024,
+                "miss_pct": 65.6667
+              },
+              "20": {
+                "released": 600,
+                "miss": 385,
+                "rejected_good": 912,
+                "miss_pct": 64.1667
+              },
+              "30": {
+                "released": 900,
+                "miss": 575,
+                "rejected_good": 802,
+                "miss_pct": 63.8889
+              },
+              "40": {
+                "released": 1200,
+                "miss": 767,
+                "rejected_good": 694,
+                "miss_pct": 63.9167
+              },
+              "50": {
+                "released": 1500,
+                "miss": 954,
+                "rejected_good": 581,
+                "miss_pct": 63.6
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1151,
+                "rejected_good": 478,
+                "miss_pct": 63.9444
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1332,
+                "rejected_good": 359,
+                "miss_pct": 63.4286
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1519,
+                "rejected_good": 246,
+                "miss_pct": 63.2917
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1693,
+                "rejected_good": 120,
+                "miss_pct": 62.7037
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1873,
+                "rejected_good": 0,
+                "miss_pct": 62.4333
+              }
+            }
+          },
+          "dwell": {
+            "fixed": {
+              "released": 1439,
+              "miss": 611,
+              "rejected_good": 299,
+              "miss_pct": 42.46
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 649,
+              "rejected_good": 275,
+              "miss_pct": 43.2667
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 19,
+                "rejected_good": 846,
+                "miss_pct": 6.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 105,
+                "rejected_good": 632,
+                "miss_pct": 17.5
+              },
+              "30": {
+                "released": 900,
+                "miss": 260,
+                "rejected_good": 487,
+                "miss_pct": 28.8889
+              },
+              "40": {
+                "released": 1200,
+                "miss": 453,
+                "rejected_good": 380,
+                "miss_pct": 37.75
+              },
+              "50": {
+                "released": 1500,
+                "miss": 647,
+                "rejected_good": 274,
+                "miss_pct": 43.1333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 864,
+                "rejected_good": 191,
+                "miss_pct": 48.0
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1098,
+                "rejected_good": 125,
+                "miss_pct": 52.2857
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1336,
+                "rejected_good": 63,
+                "miss_pct": 55.6667
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1592,
+                "rejected_good": 19,
+                "miss_pct": 58.963
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1873,
+                "rejected_good": 0,
+                "miss_pct": 62.4333
+              }
+            }
+          },
+          "linear": {
+            "fixed": {
+              "released": 1055,
+              "miss": 675,
+              "rejected_good": 747,
+              "miss_pct": 63.981
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 963,
+              "rejected_good": 589,
+              "miss_pct": 64.2
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 202,
+                "rejected_good": 1029,
+                "miss_pct": 67.3333
+              },
+              "20": {
+                "released": 600,
+                "miss": 397,
+                "rejected_good": 924,
+                "miss_pct": 66.1667
+              },
+              "30": {
+                "released": 900,
+                "miss": 580,
+                "rejected_good": 807,
+                "miss_pct": 64.4444
+              },
+              "40": {
+                "released": 1200,
+                "miss": 770,
+                "rejected_good": 697,
+                "miss_pct": 64.1667
+              },
+              "50": {
+                "released": 1500,
+                "miss": 962,
+                "rejected_good": 589,
+                "miss_pct": 64.1333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1146,
+                "rejected_good": 473,
+                "miss_pct": 63.6667
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1337,
+                "rejected_good": 364,
+                "miss_pct": 63.6667
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1529,
+                "rejected_good": 256,
+                "miss_pct": 63.7083
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1696,
+                "rejected_good": 123,
+                "miss_pct": 62.8148
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1873,
+                "rejected_good": 0,
+                "miss_pct": 62.4333
+              }
+            }
+          },
+          "learned": {
+            "fixed": {
+              "released": 790,
+              "miss": 540,
+              "rejected_good": 877,
+              "miss_pct": 68.3544
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 1010,
+              "rejected_good": 636,
+              "miss_pct": 67.3333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 203,
+                "rejected_good": 1030,
+                "miss_pct": 67.6667
+              },
+              "20": {
+                "released": 600,
+                "miss": 422,
+                "rejected_good": 949,
+                "miss_pct": 70.3333
+              },
+              "30": {
+                "released": 900,
+                "miss": 612,
+                "rejected_good": 839,
+                "miss_pct": 68.0
+              },
+              "40": {
+                "released": 1200,
+                "miss": 822,
+                "rejected_good": 749,
+                "miss_pct": 68.5
+              },
+              "50": {
+                "released": 1500,
+                "miss": 1008,
+                "rejected_good": 635,
+                "miss_pct": 67.2
+              },
+              "60": {
+                "released": 1800,
+                "miss": 1199,
+                "rejected_good": 526,
+                "miss_pct": 66.6111
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1386,
+                "rejected_good": 413,
+                "miss_pct": 66.0
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1566,
+                "rejected_good": 293,
+                "miss_pct": 65.25
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1728,
+                "rejected_good": 155,
+                "miss_pct": 64.0
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1873,
+                "rejected_good": 0,
+                "miss_pct": 62.4333
+              }
+            }
+          },
+          "pooled": {
+            "fixed": {
+              "released": 1466,
+              "miss": 728,
+              "rejected_good": 389,
+              "miss_pct": 49.6589
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 751,
+              "rejected_good": 377,
+              "miss_pct": 50.0667
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 108,
+                "rejected_good": 935,
+                "miss_pct": 36.0
+              },
+              "20": {
+                "released": 600,
+                "miss": 238,
+                "rejected_good": 765,
+                "miss_pct": 39.6667
+              },
+              "30": {
+                "released": 900,
+                "miss": 394,
+                "rejected_good": 621,
+                "miss_pct": 43.7778
+              },
+              "40": {
+                "released": 1200,
+                "miss": 557,
+                "rejected_good": 484,
+                "miss_pct": 46.4167
+              },
+              "50": {
+                "released": 1500,
+                "miss": 749,
+                "rejected_good": 376,
+                "miss_pct": 49.9333
+              },
+              "60": {
+                "released": 1800,
+                "miss": 945,
+                "rejected_good": 272,
+                "miss_pct": 52.5
+              },
+              "70": {
+                "released": 2100,
+                "miss": 1150,
+                "rejected_good": 177,
+                "miss_pct": 54.7619
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1373,
+                "rejected_good": 100,
+                "miss_pct": 57.2083
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1608,
+                "rejected_good": 35,
+                "miss_pct": 59.5556
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1873,
+                "rejected_good": 0,
+                "miss_pct": 62.4333
+              }
+            }
+          },
+          "refit": {
+            "fixed": {
+              "released": 1467,
+              "miss": 343,
+              "rejected_good": 3,
+              "miss_pct": 23.381
+            },
+            "finer_label_at_50": {
+              "released": 1500,
+              "miss": 377,
+              "rejected_good": 3,
+              "miss_pct": 25.1333
+            },
+            "budget": {
+              "10": {
+                "released": 300,
+                "miss": 0,
+                "rejected_good": 827,
+                "miss_pct": 0.0
+              },
+              "20": {
+                "released": 600,
+                "miss": 0,
+                "rejected_good": 527,
+                "miss_pct": 0.0
+              },
+              "30": {
+                "released": 900,
+                "miss": 1,
+                "rejected_good": 228,
+                "miss_pct": 0.1111
+              },
+              "40": {
+                "released": 1200,
+                "miss": 95,
+                "rejected_good": 22,
+                "miss_pct": 7.9167
+              },
+              "50": {
+                "released": 1500,
+                "miss": 376,
+                "rejected_good": 3,
+                "miss_pct": 25.0667
+              },
+              "60": {
+                "released": 1800,
+                "miss": 673,
+                "rejected_good": 0,
+                "miss_pct": 37.3889
+              },
+              "70": {
+                "released": 2100,
+                "miss": 973,
+                "rejected_good": 0,
+                "miss_pct": 46.3333
+              },
+              "80": {
+                "released": 2400,
+                "miss": 1273,
+                "rejected_good": 0,
+                "miss_pct": 53.0417
+              },
+              "90": {
+                "released": 2700,
+                "miss": 1573,
+                "rejected_good": 0,
+                "miss_pct": 58.2593
+              },
+              "100": {
+                "released": 3000,
+                "miss": 1873,
+                "rejected_good": 0,
+                "miss_pct": 62.4333
+              }
+            }
+          }
+        }
+      },
+      "paired_delta_pp": {
+        "learned-latest": [
+          -6.8,
+          -9.402,
+          -4.265
+        ],
+        "learned-dwell": [
+          8.467,
+          6.132,
+          11.133
+        ],
+        "refit-learned": [
+          -34.933,
+          -37.267,
+          -32.4
+        ],
+        "pooled-learned": [
+          -15.133,
+          -16.6,
+          -13.333
+        ],
+        "pooled-dwell": [
+          -6.667,
+          -8.933,
+          -4.0
+        ]
+      }
+    }
+  },
+  "examples": [
+    {
+      "id": 61,
+      "xyz": [
+        [
+          -0.7313322394653933,
+          -0.716144909658972,
+          -1.5
+        ],
+        [
+          -0.484593758975063,
+          -0.6208637166078659,
+          -1.5
+        ],
+        [
+          -0.23847413890427943,
+          -0.5091727846699808,
+          -1.5
+        ],
+        [
+          -0.01624397820712837,
+          -0.3930279234407302,
+          -1.5
+        ],
+        [
+          0.16303546118588705,
+          -0.283807417234345,
+          -1.5
+        ],
+        [
+          0.2859665760939259,
+          -0.19128210153553304,
+          -1.5
+        ],
+        [
+          0.34561146410011423,
+          -0.12282386963909521,
+          -1.5
+        ],
+        [
+          0.34160928906845284,
+          -0.08290767727672105,
+          -1.5
+        ],
+        [
+          0.2796605901837001,
+          -0.0729296970957568,
+          -1.5
+        ],
+        [
+          0.1704803289615628,
+          -0.09133242260028436,
+          -1.5
+        ],
+        [
+          0.028363300510037246,
+          -0.13399920378857547,
+          -1.5
+        ],
+        [
+          -0.13046974029877975,
+          -0.19485830204465104,
+          -1.222493233605154
+        ],
+        [
+          -0.2895701827600519,
+          -0.26662170681411235,
+          -0.9224999979651513
+        ],
+        [
+          -0.43383928382303694,
+          -0.34157743673526775,
+          -0.6224999999993882
+        ],
+        [
+          -0.5508460703291563,
+          -0.41235577499276016,
+          -0.3224999999999998
+        ],
+        [
+          -0.631782258028371,
+          -0.4725990095554425,
+          -0.022499999999999076
+        ],
+        [
+          -0.6719940467422816,
+          -0.5174792811877706,
+          0.27750000000000163
+        ],
+        [
+          -0.6710757744677398,
+          -0.5440281670035109,
+          0.5775000000000006
+        ],
+        [
+          -0.6325531870728287,
+          -0.5512625082504057,
+          0.8774999999999973
+        ],
+        [
+          -0.5632206477078864,
+          -0.5401115941183098,
+          1.1774999999999936
+        ],
+        [
+          -0.47222402489043996,
+          -0.5131692095245163,
+          1.4774999999999903
+        ],
+        [
+          -0.36999742780714845,
+          -0.47430868533918374,
+          1.7774999999999865
+        ],
+        [
+          -0.26716676327348965,
+          -0.4282088828133246,
+          2.0774999999999832
+        ],
+        [
+          -0.1735267874081246,
+          -0.3798434764678408,
+          2.3774999999999795
+        ],
+        [
+          -0.09718244217203201,
+          -0.3339849995671829,
+          2.6774999999999842
+        ],
+        [
+          -0.04392210863500158,
+          -0.2947694146735651,
+          2.9774999999999894
+        ],
+        [
+          -0.016862777914677787,
+          -0.2653574103793874,
+          3.2774999999999945
+        ],
+        [
+          -0.01637802943660862,
+          -0.2477164328873664,
+          3.5774999999999997
+        ],
+        [
+          -0.04029199684836062,
+          -0.24253401297708255,
+          3.877500000000005
+        ],
+        [
+          -0.08429870311202883,
+          -0.24925962439512234,
+          4.17750000000001
+        ],
+        [
+          -0.1425481862340003,
+          -0.26626036112969964,
+          4.477500000000015
+        ],
+        [
+          -0.2083299295122258,
+          -0.29106616559287846,
+          4.77750000000002
+        ],
+        [
+          -0.2747806990616397,
+          -0.3206738828279549,
+          5.077500000000025
+        ],
+        [
+          -0.33554767320521783,
+          -0.3518764102870572,
+          5.377500000000031
+        ],
+        [
+          -0.3853477633495888,
+          -0.38158365474016326,
+          5.677500000000036
+        ],
+        [
+          -0.4203788040390749,
+          -0.40710556735602754,
+          5.977500000000041
+        ]
+      ],
+      "obs": [
+        [
+          -0.9003429123618687,
+          -0.8854189823155113
+        ],
+        [
+          -0.41671200471751346,
+          -0.5364393336309577
+        ],
+        [
+          -0.2852415333430252,
+          -0.47919945195850333
+        ],
+        [
+          -0.07296158056852782,
+          -0.3161629662018605
+        ],
+        [
+          0.24840274674545834,
+          -0.41621908493437815
+        ],
+        [
+          0.43010040681288986,
+          -0.15041975747350556
+        ],
+        [
+          0.3578965482421224,
+          -0.19088085262893714
+        ],
+        [
+          0.3876562397230606,
+          0.02579533158877384
+        ],
+        [
+          0.3442559673835119,
+          -0.06741443182482988
+        ],
+        [
+          0.19103324371876557,
+          -0.11397878196750105
+        ],
+        [
+          0.05541296928165537,
+          -0.17106397436069348
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "xyz": [
+        [
+          -0.7255657487753926,
+          -0.17393931326943568,
+          -1.5
+        ],
+        [
+          -0.21153001945729974,
+          0.6288250956519598,
+          -1.5
+        ],
+        [
+          0.18439478837627263,
+          1.261394673235665,
+          -1.5
+        ],
+        [
+          0.43456557998350537,
+          1.6780563641744415,
+          -1.5
+        ],
+        [
+          0.5274620729985005,
+          1.8573784806081044,
+          -1.5
+        ],
+        [
+          0.4674304935586197,
+          1.8022114986148594,
+          -1.5
+        ],
+        [
+          0.2729451878325965,
+          1.537387805880018,
+          -1.5
+        ],
+        [
+          -0.026323209507985598,
+          1.1055307549340614,
+          -1.5
+        ],
+        [
+          -0.3932554496895246,
+          0.5615282307045196,
+          -1.5
+        ],
+        [
+          -0.7874238472435655,
+          -0.03369392693144799,
+          -1.5
+        ],
+        [
+          -1.1691998207580019,
+          -0.6194500774938225,
+          -1.5
+        ],
+        [
+          -1.5034422942989214,
+          -1.1410252799572662,
+          -1.222493233605154
+        ],
+        [
+          -1.7624524885878134,
+          -1.5543609026234495,
+          -0.9224999979651513
+        ],
+        [
+          -1.9279764397922505,
+          -1.82933869292379,
+          -0.6224999999993882
+        ],
+        [
+          -1.9921451028131585,
+          -1.9514692856177405,
+          -0.3224999999999998
+        ],
+        [
+          -1.957351779289491,
+          -1.9219585449701806,
+          -0.022499999999999076
+        ],
+        [
+          -1.9415477681651416,
+          -1.9026532182316365,
+          0.004286555165014194
+        ],
+        [
+          -1.9414770068278324,
+          -1.9025442187413681,
+          0.00026553242958593515
+        ],
+        [
+          -1.9414062169277602,
+          -1.9024351633728698,
+          8.41457619598085e-05
+        ],
+        [
+          -1.9413354321183394,
+          -1.902326115846763,
+          7.597025102779043e-05
+        ],
+        [
+          -1.941264652650219,
+          -1.9022170765491955,
+          7.560175965082294e-05
+        ],
+        [
+          -1.9411938785288778,
+          -1.9021080454886072,
+          7.558515078898154e-05
+        ],
+        [
+          -1.9411231097541648,
+          -1.9019990226647676,
+          7.558440218446982e-05
+        ],
+        [
+          -1.9410523463256886,
+          -1.9018900080770709,
+          7.55843684427937e-05
+        ],
+        [
+          -1.940981588243046,
+          -1.9017810017248964,
+          7.55843669220102e-05
+        ],
+        [
+          -1.9409108355058322,
+          -1.9016720036076227,
+          7.558436685339842e-05
+        ],
+        [
+          -1.9408400881136434,
+          -1.9015630137246273,
+          7.558436685095593e-05
+        ],
+        [
+          -1.9407693460660767,
+          -1.9014540320752877,
+          7.558436685095593e-05
+        ],
+        [
+          -1.9406986093627283,
+          -1.9013450586589817,
+          7.558436685095593e-05
+        ],
+        [
+          -1.940627878003194,
+          -1.9012360934750878,
+          7.558436685095593e-05
+        ],
+        [
+          -1.9405571519870701,
+          -1.901127136522984,
+          7.558436685095593e-05
+        ],
+        [
+          -1.9404864313139532,
+          -1.9010181878020485,
+          7.558436685095593e-05
+        ],
+        [
+          -1.940415715983439,
+          -1.9009092473116593,
+          7.558436685095593e-05
+        ],
+        [
+          -1.9403450059951246,
+          -1.900800315051194,
+          7.558436685095593e-05
+        ],
+        [
+          -1.9402743013486061,
+          -1.9006913910200325,
+          7.558436685095593e-05
+        ],
+        [
+          -1.9402036020434803,
+          -1.9005824752175515,
+          7.558436685095593e-05
+        ]
+      ],
+      "obs": [
+        [
+          -0.7626623490542993,
+          -0.13019515237879753
+        ],
+        [
+          -0.4136559548111024,
+          0.5206474519216054
+        ],
+        [
+          0.1527670405345414,
+          1.3941520768161668
+        ],
+        [
+          0.4998261539486104,
+          1.560352847983283
+        ],
+        [
+          0.44798837320240686,
+          1.8617518756226923
+        ],
+        [
+          0.4254203067212447,
+          1.7054464721877929
+        ],
+        [
+          0.4114652125035807,
+          1.3691308332099537
+        ],
+        [
+          -0.09869922854518323,
+          1.0459216781545058
+        ],
+        [
+          -0.345192451055187,
+          0.3956283533244125
+        ],
+        [
+          -0.6150625437391636,
+          -0.07061293138000507
+        ],
+        [
+          -1.2159119436997505,
+          -0.5603130834944678
+        ]
+      ]
+    }
+  ]
+}
