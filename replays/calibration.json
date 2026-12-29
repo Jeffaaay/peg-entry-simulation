@@ -1,0 +1,155 @@
+{
+  "test": {
+    "seeds": [
+      7302,
+      7303
+    ],
+    "starts_per_seed": 2000,
+    "stiffness_N_m": 90,
+    "waits_ms": [
+      0,
+      40
+    ],
+    "depth_checks_ms_after_descent": [
+      230,
+      240,
+      250
+    ],
+    "threshold_mm": 3.5
+  },
+  "source": {
+    "stiffness_N_m": 40,
+    "seed": 6201,
+    "starts": 800
+  },
+  "hover": {
+    "stiffness_N_m": 90,
+    "seed": 8401,
+    "target_noise_seed": 8402,
+    "tracks_per_fit": 20,
+    "fits": 100,
+    "sampling_stride": 50
+  },
+  "per_4000_starts": {
+    "immediate": {
+      "passes": 1582.0,
+      "pass_pct": 39.55,
+      "rescued_vs_now": 0.0,
+      "spoiled_vs_now": 0.0,
+      "mean_wait_ms": 0.0
+    },
+    "fixed_40_ms": {
+      "passes": 1584.0,
+      "pass_pct": 39.6,
+      "rescued_vs_now": 843.0,
+      "spoiled_vs_now": 841.0,
+      "mean_wait_ms": 40.0
+    },
+    "transfer": {
+      "passes": 1374.0,
+      "pass_pct": 34.35,
+      "rescued_vs_now": 478.0,
+      "spoiled_vs_now": 686.0,
+      "mean_wait_ms": 27.79
+    },
+    "refit_batch_0": {
+      "passes": 2417.0,
+      "pass_pct": 60.425,
+      "rescued_vs_now": 840.0,
+      "spoiled_vs_now": 5.0,
+      "mean_wait_ms": 20.68
+    },
+    "refit_mean_over_batches": {
+      "passes": 2415.4,
+      "pass_pct": 60.385,
+      "rescued_vs_now": 840.45,
+      "spoiled_vs_now": 7.05,
+      "mean_wait_ms": 20.8891
+    },
+    "neither_wait_passes": 1575
+  },
+  "illustration": {
+    "seed": 7302,
+    "id": 9,
+    "batch": 0,
+    "matching_starts": 365,
+    "transfer_wait_ms": 0,
+    "refit_wait_ms": 40,
+    "history_xy_mm": [
+      [
+        -1.06258223,
+        -1.68825293
+      ],
+      [
+        -0.49758305,
+        -1.05205115
+      ],
+      [
+        0.02479739,
+        -0.47772827
+      ],
+      [
+        0.49251308,
+        -0.00484015
+      ],
+      [
+        0.62254584,
+        0.27026188
+      ],
+      [
+        0.84899914,
+        0.47519056
+      ],
+      [
+        0.76858871,
+        0.58084095
+      ]
+    ],
+    "transfer_prediction_xy_mm": [
+      [
+        -1.28420756,
+        -1.4336486
+      ],
+      [
+        -1.4346125,
+        -1.78267936
+      ]
+    ],
+    "refit_prediction_xy_mm": [
+      [
+        -0.74886039,
+        -1.22302145
+      ],
+      [
+        0.37272399,
+        -0.03541202
+      ]
+    ],
+    "actual_xy_mm_50_ms_after_descent": [
+      [
+        -0.64343041,
+        -1.22495558
+      ],
+      [
+        0.3585021,
+        -0.05617192
+      ]
+    ],
+    "depth_mm": [
+      [
+        0.00015117,
+        0.00015117,
+        0.00015117
+      ],
+      [
+        5.3775,
+        5.6775,
+        5.9775
+      ]
+    ],
+    "passed": [
+      false,
+      true
+    ]
+  }
+}
