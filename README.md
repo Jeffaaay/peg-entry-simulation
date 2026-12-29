@@ -1,23 +1,36 @@
-# Why does a peg that looks centered hit the rim?
+# Peg entry in MuJoCo
 
-A centered 4 mm square peg has **1 mm of clearance per side** in a 6 mm opening. Even an immediate descent leaves about 70 ms for drift after the last reading, with 20 ms of sensor delay and 50 ms of travel to the rim. What happens if we change only when it starts to descend?
+How much does a short wait change an insertion attempt? In a MuJoCo sweep of **4,000 starting states**, waiting 40 ms turned 843 failures into passes and 841 passes into failures. That is a net change of just two passes.
 
-[![Three synchronized MuJoCo replays. The peg hits the rim with no wait, enters after a 20 ms wait, and hits another edge after a 40 ms wait.](replays/media/timing.gif)](https://raw.githubusercontent.com/Jeffaaay/peg-entry-simulation/main/replays/media/timing.mp4)
+[Original run log](results/timing/sim.log) · [Recorded arrays](results/timing/) · [One trial in JSON](results/timing/trial_7302_51.json) · [Check the results](replays/) · [MuJoCo model](fixture.xml) · [Pilot paper](output/pdf/entry-study.pdf)
 
-**[02 · Download timing comparison (1080p MP4)](https://raw.githubusercontent.com/Jeffaaay/peg-entry-simulation/main/replays/media/timing.mp4)** · [Still frame](replays/media/timing.png) · [Replay code and trial IDs](replays/) · [Two-page working paper](output/pdf/entry-study.pdf)
+The experiment ran headlessly in MuJoCo 3.5.0. It saved numerical measurements without recording the viewer. The figures below plot those measurements. The model consists of a 4 mm square peg, a 6 mm square opening and a lateral spring and damper.
 
-The three runs above start with the same position, velocity and spring offset. With no wait, the peg reaches the rim 1.46 mm to the right of center. A 20 ms wait lets it enter. A 40 ms wait carries it too far along the other axis. The best delay depends on the starting state.
+## What did the simulator measure?
 
-| **01 · Alignment failure** · [Preview](https://raw.githubusercontent.com/Jeffaaay/peg-entry-simulation/main/replays/media/alignment.gif) · [Download MP4](https://raw.githubusercontent.com/Jeffaaay/peg-entry-simulation/main/replays/media/alignment.mp4) | **03 · Calibration recovery** · [Preview](https://raw.githubusercontent.com/Jeffaaay/peg-entry-simulation/main/replays/media/calibration.gif) · [Download MP4](https://raw.githubusercontent.com/Jeffaaay/peg-entry-simulation/main/replays/media/calibration.mp4) |
-|:---|:---|
-| [![Two similar delayed readings lead to a pass and a miss.](replays/media/alignment.png)](https://raw.githubusercontent.com/Jeffaaay/peg-entry-simulation/main/replays/media/alignment.gif) | [![On the stiffer support, the old predictor chooses immediate descent. The local refit waits and passes.](replays/media/calibration.png)](https://raw.githubusercontent.com/Jeffaaay/peg-entry-simulation/main/replays/media/calibration.gif) |
-| Both sensor readings are within 0.40 mm of center on each axis. Only one peg clears the rim. | On the same 90 N/m support, a local refit changes the decision from immediate descent to a 40 ms wait. |
+The two 90 N/m test files contain **100,000 descents**. Each starting state was tested at 25 waits from 0 to 120 ms in 5 ms steps. A pass requires at least 3.5 mm of tip depth below the rim at **all three checks**, timed from the start of descent.
 
-All three clips replay selected **MuJoCo simulations** in slow motion. The top views show the peg footprint over the opening. A pass requires at least 3.5 mm of depth at **each** of 230, 240 and 250 ms after descent begins. The examples illustrate mechanisms. The experiments below measure how often the rules succeed.
+[Seed 7302, trial 51](results/timing/trial_7302_51.json) illustrates why timing can matter. These are three rows from the same initial state, rounded to five decimal places. The full record includes all 25 waits, the original sensor readings and lateral velocities.
+
+| Wait | Depth at 230 ms | At 240 ms | At 250 ms | Result |
+|---:|---:|---:|---:|:---|
+| 0 ms | 0.00015 mm | 0.00015 mm | 0.00015 mm | Miss |
+| 20 ms | 5.36246 mm | 5.66246 mm | 5.96246 mm | Pass |
+| 40 ms | 0.00015 mm | 0.00015 mm | 0.00015 mm | Miss |
+
+![Top-down plot of the measured lateral positions in trial 51, 50 ms after each descent started.](figures/timing-example.png)
+
+Only 99 of the 4,000 starts passed at 20 ms and missed at both 0 and 40 ms. The table below shows **all** starts at those three waits. Each row uses the same initial states across columns.
+
+| Original MuJoCo output | Starts | Passes at 0 ms | At 20 ms | At 40 ms |
+|:---|---:|---:|---:|---:|
+| [Seed 7302](results/timing/base_7302_90.npz) | 2,000 | 785 | 785 | 774 |
+| [Seed 7303](results/timing/base_7303_90.npz) | 2,000 | 797 | 842 | 810 |
+| **Total** | **4,000** | **1,582** | **1,627** | **1,584** |
 
 ## Can a controller pick when to descend?
 
-In an exploratory follow-up, each rule attempts all **4,000 matched starts** on the 90 N/m support. At decision time, the controller can descend immediately or wait 40 ms. It gets no new readings during the wait. The 20 ms option in the three-way illustration is outside this two-action comparison.
+The two-choice experiment uses the 0 and 40 ms columns of the sweep. Each rule attempts every start on the 90 N/m support. The sensor has a 20 ms delay and the controller receives no new readings during the wait.
 
 | Timing rule | Pass rate | Misses rescued | Passes lost |
 |:---|---:|---:|---:|
@@ -28,7 +41,7 @@ In an exploratory follow-up, each rule attempts all **4,000 matched starts** on 
 
 The last two columns compare outcomes **on the same starts** against immediate descent. The refit row averages 100 calibration batches on the same 4,000 test starts, so its counts are fractional.
 
-**Why does a fixed wait change so little overall?** It saves 843 attempts and loses 841 others. On 1,575 starts neither option works, so even perfect foresight could pass at most 2,425 of 4,000 starts with these two choices.
+On 1,575 starts both choices fail. Even a controller that knew both outcomes in advance could pass at most 2,425 of the 4,000 starts with these two choices.
 
 The model lets the peg move laterally in the same way during hover and free descent until contact. That assumption makes hover calibration useful here and needs testing on hardware.
 
@@ -37,6 +50,8 @@ The model lets the peg move laterally in the same way during hover and free desc
 ## Which descents should we attempt?
 
 The [original pilot](output/pdf/entry-study.pdf) asks a different question. Each rule ranks 3,000 fixed trajectories at each stiffness and selects 1,500. No rule can change the descent time. The table reports **misses among the selected half** at 20 ms sensing delay. Lower is better.
+
+![Pilot runs 61 and 9 at 40 N/m. Their last measurements look similar but only run 61 reaches the required depth.](figures/entry.png)
 
 | Selection rule | 40 N/m | 65 N/m | 90 N/m |
 |---|---:|---:|---:|
@@ -77,4 +92,4 @@ python figures.py
 tectonic --outdir output/pdf entry-study.tex
 ~~~
 
-The paper text describes the included run. Recheck the prose after changing simulation parameters. The class file retains its original distribution notice. For the additional timing experiment and videos, see the [replay instructions](replays/). OpenAI Codex assisted with the simulation, analysis, figures, replays and draft.
+The paper text describes the included run. Recheck the prose after changing simulation parameters. The class file retains its original distribution notice. The [archive checks](replays/) recompute the timing results from the stored arrays. OpenAI Codex assisted with the simulation, analysis, figures, verification and draft.
