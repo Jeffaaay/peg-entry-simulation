@@ -4,9 +4,9 @@ Each film follows simulated motion from 100 ms before the decision until 250 ms 
 
 | Replay | Seed and zero-based trial | Wait | Minimum of three depths |
 |:---|:---|:---|:---|
-| [01 · Alignment](media/alignment.mp4) · [still](media/alignment.png) | 5102 · 61 and 9, at 40 N/m | Both 0 ms | 5.38 and 0.00 mm |
-| [02 · Timing](media/timing.mp4) · [still](media/timing.png) | 7302 · 51, at 90 N/m | 0, 20 and 40 ms | 0.00, 5.36 and 0.00 mm |
-| [03 · Calibration](media/calibration.mp4) · [still](media/calibration.png) | 7302 · 9, at 90 N/m | 0 and 40 ms | 0.00 and 5.38 mm |
+| [01 · Alignment](https://raw.githubusercontent.com/Jeffaaay/peg-entry-simulation/main/replays/media/alignment.gif) · [MP4](https://raw.githubusercontent.com/Jeffaaay/peg-entry-simulation/main/replays/media/alignment.mp4) · [still](media/alignment.png) | 5102 · 61 and 9, at 40 N/m | Both 0 ms | 5.38 and 0.00 mm |
+| [02 · Timing](https://raw.githubusercontent.com/Jeffaaay/peg-entry-simulation/main/replays/media/timing.gif) · [MP4](https://raw.githubusercontent.com/Jeffaaay/peg-entry-simulation/main/replays/media/timing.mp4) · [still](media/timing.png) | 7302 · 51, at 90 N/m | 0, 20 and 40 ms | 0.00, 5.36 and 0.00 mm |
+| [03 · Calibration](https://raw.githubusercontent.com/Jeffaaay/peg-entry-simulation/main/replays/media/calibration.gif) · [MP4](https://raw.githubusercontent.com/Jeffaaay/peg-entry-simulation/main/replays/media/calibration.mp4) · [still](media/calibration.png) | 7302 · 9, at 90 N/m | 0 and 40 ms | 0.00 and 5.38 mm |
 
 The clips deliberately show contrasting outcomes. Trial IDs are local to each seed. The two trials numbered 9 are unrelated. The first pair comes from the [pilot examples](../results/summary.json). The other examples are from a separate timing experiment.
 
@@ -43,4 +43,4 @@ python -m pip install Pillow==12.2.0 PyOpenGL==3.1.10
 python replays/render.py
 ~~~
 
-To render a single clip, add `--scene alignment`, `--scene timing` or `--scene calibration`. Use `--posters` to generate only the stills. The complete run writes three silent 15.5-second H.264 MP4s at 1920 × 1080 and 30 fps, three PNGs, and a looping timing preview to [media](media/).
+To render a single clip, add `--scene alignment`, `--scene timing` or `--scene calibration`. Use `--posters` to generate only the stills. The complete run writes three silent 15.5-second H.264 MP4s at 1920 × 1080 and 30 fps, three PNGs and three looping GIF previews to [media](media/).

@@ -203,14 +203,14 @@ def encode(name, tracks, posters_only=False):
                 proc.stdin.write(scene.frame(frame).tobytes())
         if proc.returncode:
             raise RuntimeError(f"Encoding {name} failed")
-        if name == "timing":
-            # A lower frame rate keeps the embedded repository preview compact.
-            graph = ("fps=8,scale=864:-2:flags=lanczos,split[a][b];"
-                     "[a]palettegen=stats_mode=full[p];"
-                     "[b][p]paletteuse=dither=bayer:bayer_scale=4:diff_mode=rectangle")
-            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(MEDIA/"timing.mp4"),
-                            "-filter_complex", graph, "-loop", "0", str(MEDIA/"timing.gif")],
-                           check=True)
+        # Keep the embedded preview and the two click-through previews compact.
+        width = 864 if name == "timing" else 800
+        graph = (f"fps=8,scale={width}:-2:flags=lanczos,split[a][b];"
+                 "[a]palettegen=stats_mode=full[p];"
+                 "[b][p]paletteuse=dither=bayer:bayer_scale=4:diff_mode=rectangle")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(MEDIA/f"{name}.mp4"),
+                        "-filter_complex", graph, "-loop", "0", str(MEDIA/f"{name}.gif")],
+                       check=True)
     finally:
         scene.camera.close()
 
